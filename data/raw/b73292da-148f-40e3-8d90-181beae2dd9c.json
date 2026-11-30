@@ -1,0 +1,15 @@
+{
+  "changeId": "b73292da-148f-40e3-8d90-181beae2dd9c",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:323AC0000000103",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261130#323AC0000000103",
+  "title": "公認会計士法",
+  "detectedAt": "2026-11-30T10:45:48.965Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十三年法律第百三号\",\"LawName\":\"公認会計士法\",\"LawNameKana\":\"こうにんかいけいしほう\",\"OldLawName\":\"\",\"PromulgationDate\":19480706,\"AmendName\":\"情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律\",\"AmendNo\":\"令和五年法律第八十号\",\"AmendPromulgationDate\":20231129,\"EnforcementDate\":20261130,\"EnforcementComment\":\"\",\"LawId\":\"323AC0000000103\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323AC0000000103_20261130_505AC0000000080\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 公認会計士法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十三年法律第百三号\",\"LawName\":\"公認会計士法\",\"LawNameKana\":\"こうにんかいけいしほう\",\"OldLawName\":\"\",\"PromulgationDate\":19480706,\"AmendName\":\"金融商品取引法及び資金決済に関する法律の一部を改正する法律\",\"AmendNo\":\"令和八年法律第六十四号\",\"AmendPromulgationDate\":20260723,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"323AC0000000103\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323AC0000000103_20270401_508AC0000000064\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十三年法律第百三号\",\"LawName\":\"公認会計士法\",\"LawNameKana\":\"こうにんかいけいしほう\",\"OldLawName\":\"\",\"PromulgationDate\":19480706,\"AmendName\":\"情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律\",\"AmendNo\":\"令和五年法律第八十号\",\"AmendPromulgationDate\":20231129,\"EnforcementDate\":20261130,\"EnforcementComment\":\"\",\"LawId\":\"323AC0000000103\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323AC0000000103_20261130_505AC0000000080\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}
