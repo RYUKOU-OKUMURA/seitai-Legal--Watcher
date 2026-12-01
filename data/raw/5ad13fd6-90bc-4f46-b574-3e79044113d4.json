@@ -1,0 +1,14 @@
+{
+  "changeId": "5ad13fd6-90bc-4f46-b574-3e79044113d4",
+  "sourceId": "egov-pubcomment-list-insurance",
+  "sourceName": "e-Govパブコメ 意見募集（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260279",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260279",
+  "title": "国民年金システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件（案）等に関する御意見の募集について",
+  "detectedAt": "2026-12-01T18:15:56.566Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/11/30 受付締切日時：2026/12/14 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省年金局事業管理課法令係",
+  "links": [],
+  "httpStatus": 200
+}

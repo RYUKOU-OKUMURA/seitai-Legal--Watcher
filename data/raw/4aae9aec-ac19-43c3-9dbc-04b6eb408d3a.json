@@ -1,0 +1,24 @@
+{
+  "changeId": "4aae9aec-ac19-43c3-9dbc-04b6eb408d3a",
+  "sourceId": "mhlw-news",
+  "sourceName": "厚生労働省報道発表（月別一覧）",
+  "sourceWeight": "high",
+  "targetKey": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html",
+  "url": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html",
+  "title": "報道発表資料　2026年12月 ｜厚生労働省",
+  "detectedAt": "2026-12-01T18:15:56.566Z",
+  "changeType": "new",
+  "bodyExcerpt": "ホーム > 報道・広報 > 報道発表資料 > 報道発表資料 2026年12月 報道発表資料 2026年12月 資料一覧 2026年12月1日（火）掲載 令和７年「国民健康・栄養調査」の結果（概要版）を公表します NEW 食品中の放射性物質の検査結果について（１５２３報） NEW 令和７年度「無承認無許可医薬品等買上調査」及び 「インターネット販売製品の買上調査」の結果を公表します NEW PDFファイルを見るためには、Adobe Readerというソフトが必要です。Adobe Readerは無料で配布されていますので、こちらからダウンロードしてください。",
+  "links": [
+    "https://get.adobe.com/jp/reader",
+    "https://www.mhlw.go.jp/houdou_kouhou/index.html",
+    "https://www.mhlw.go.jp/index.html",
+    "https://www.mhlw.go.jp/stf/houdou/index.html",
+    "https://www.mhlw.go.jp/stf/newpage_77224.html",
+    "https://www.mhlw.go.jp/stf/newpage_77460.html",
+    "https://www.mhlw.go.jp/stf/newpage_77649.html"
+  ],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": []
+}

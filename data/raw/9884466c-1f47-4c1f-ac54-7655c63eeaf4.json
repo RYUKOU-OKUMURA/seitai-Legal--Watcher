@@ -1,0 +1,14 @@
+{
+  "changeId": "9884466c-1f47-4c1f-ac54-7655c63eeaf4",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260118",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260118",
+  "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令案に関する御意見募集の結果について",
+  "detectedAt": "2026-12-01T18:15:56.566Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/11/30 案の公示日：2026/07/28 受付締切日時：2026/08/26 23:59 命令等の公布日：2026/11/30 提出意見数：8 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局総務課\n03－5253－1111（内線4211）\n03－3595－2377（直通）",
+  "links": [],
+  "httpStatus": 200
+}
