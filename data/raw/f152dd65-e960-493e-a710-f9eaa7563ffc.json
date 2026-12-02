@@ -1,0 +1,30 @@
+{
+  "changeId": "f152dd65-e960-493e-a710-f9eaa7563ffc",
+  "sourceId": "mhlw-news",
+  "sourceName": "厚生労働省報道発表（月別一覧）",
+  "sourceWeight": "high",
+  "targetKey": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html",
+  "url": "https://www.mhlw.go.jp/stf/houdou/houdou_list_202612.html",
+  "title": "報道発表資料　2026年12月 ｜厚生労働省",
+  "detectedAt": "2026-12-02T23:31:07.220Z",
+  "changeType": "updated",
+  "bodyExcerpt": "ホーム > 報道・広報 > 報道発表資料 > 報道発表資料 2026年12月 報道発表資料 2026年12月 資料一覧 2026年12月2日（水）掲載 第14回自殺総合対策の推進に関する有識者会議を開催します NEW 「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内） NEW 第40回特定石綿被害建設業務労働者等認定審査会専門委員会 開催案内 NEW 被保護者調査（令和８年９月分概数） NEW 2026年12月1日（火）掲載 令和７年「国民健康・栄養調査」の結果（概要版）を公表します NEW 食品中の放射性物質の検査結果について（１５２３報） NEW 令和７年度「無承認無許可医薬品等買上調査」及び 「インターネット販売製品の買上調査」の結果を公表します NEW 2026年11月26日（木）掲載 第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループの開催案内 NEW PDFファイルを見るためには、Adobe Readerというソフトが必要です。Adobe Readerは無料で配布されていますので、こちらからダウンロードしてください。",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,10 +1,15 @@\n 報道発表資料　2026年12月 ｜厚生労働省\n-ホーム > 報道・広報 > 報道発表資料 > 報道発表資料 2026年12月 報道発表資料 2026年12月 資料一覧 2026年12月1日（火）掲載 令和７年「国民健康・栄養調査」の結果（概要版）を公表します NEW 食品中の放射性物質の検査結果について（１５２３報） NEW 令和７年度「無承認無許可医薬品等買上調査」及び 「インターネット販売製品の買上調査」の結果を公表します NEW PDFファイルを見るためには、Adobe Readerというソフトが必要です。Adobe Readerは無料で配布されていますので、こちらからダウンロードしてください。\n+ホーム > 報道・広報 > 報道発表資料 > 報道発表資料 2026年12月 報道発表資料 2026年12月 資料一覧 2026年12月2日（水）掲載 第14回自殺総合対策の推進に関する有識者会議を開催します NEW 「第95回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内） NEW 第40回特定石綿被害建設業務労働者等認定審査会専門委員会 開催案内 NEW 被保護者調査（令和８年９月分概数） NEW 2026年12月1日（火）掲載 令和７年「国民健康・栄養調査」の結果（概要版）を公表します NEW 食品中の放射性物質の検査結果について（１５２３報） NEW 令和７年度「無承認無許可医薬品等買上調査」及び 「インターネット販売製品の買上調査」の結果を公表します NEW 2026年11月26日（木）掲載 第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループの開催案内 NEW PDFファイルを見るためには、Adobe Readerというソフトが必要です。Adobe Readerは無料で配布されていますので、こちらからダウンロードしてください。\n https://get.adobe.com/jp/reader\n https://www.mhlw.go.jp/houdou_kouhou/index.html\n https://www.mhlw.go.jp/index.html\n https://www.mhlw.go.jp/stf/houdou/index.html\n https://www.mhlw.go.jp/stf/newpage_77224.html\n https://www.mhlw.go.jp/stf/newpage_77460.html\n https://www.mhlw.go.jp/stf/newpage_77649.html\n+https://www.mhlw.go.jp/stf/newpage_77667.html\n+https://www.mhlw.go.jp/stf/newpage_77741.html\n+https://www.mhlw.go.jp/stf/newpage_77779.html\n+https://www.mhlw.go.jp/stf/shingi/0001210262_00106.html\n+https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html\n \n",
+  "links": [
+    "https://get.adobe.com/jp/reader",
+    "https://www.mhlw.go.jp/houdou_kouhou/index.html",
+    "https://www.mhlw.go.jp/index.html",
+    "https://www.mhlw.go.jp/stf/houdou/index.html",
+    "https://www.mhlw.go.jp/stf/newpage_77224.html",
+    "https://www.mhlw.go.jp/stf/newpage_77460.html",
+    "https://www.mhlw.go.jp/stf/newpage_77649.html",
+    "https://www.mhlw.go.jp/stf/newpage_77667.html",
+    "https://www.mhlw.go.jp/stf/newpage_77741.html",
+    "https://www.mhlw.go.jp/stf/newpage_77779.html",
+    "https://www.mhlw.go.jp/stf/shingi/0001210262_00106.html",
+    "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html"
+  ],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": []
+}

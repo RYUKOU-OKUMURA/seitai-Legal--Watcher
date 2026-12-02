@@ -1,0 +1,15 @@
+{
+  "changeId": "99748c26-8318-48bc-87a9-b086e626d707",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:324AC0000000188",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261203#324AC0000000188",
+  "title": "測量法",
+  "detectedAt": "2026-12-02T23:31:07.220Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十四年法律第百八十八号\",\"LawName\":\"測量法\",\"LawNameKana\":\"そくりょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19490603,\"AmendName\":\"地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律\",\"AmendNo\":\"令和八年法律第二十七号\",\"AmendPromulgationDate\":20260603,\"EnforcementDate\":20261203,\"EnforcementComment\":\"\",\"LawId\":\"324AC0000000188\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=324AC0000000188_20261203_508AC0000000027\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 測量法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十四年法律第百八十八号\",\"LawName\":\"測量法\",\"LawNameKana\":\"そくりょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19490603,\"AmendName\":\"地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律\",\"AmendNo\":\"令和八年法律第二十七号\",\"AmendPromulgationDate\":20260603,\"EnforcementDate\":20260903,\"EnforcementComment\":\"\",\"LawId\":\"324AC0000000188\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=324AC0000000188_20260903_508AC0000000027\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十四年法律第百八十八号\",\"LawName\":\"測量法\",\"LawNameKana\":\"そくりょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19490603,\"AmendName\":\"地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律\",\"AmendNo\":\"令和八年法律第二十七号\",\"AmendPromulgationDate\":20260603,\"EnforcementDate\":20261203,\"EnforcementComment\":\"\",\"LawId\":\"324AC0000000188\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=324AC0000000188_20261203_508AC0000000027\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}
