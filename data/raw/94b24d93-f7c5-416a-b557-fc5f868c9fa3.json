@@ -1,0 +1,14 @@
+{
+  "changeId": "94b24d93-f7c5-416a-b557-fc5f868c9fa3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508M60002000027",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261204#508M60002000027",
+  "title": "防衛省の職員の俸給の切替えに関する省令",
+  "detectedAt": "2026-12-04T02:39:33.753Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和八年防衛省令第二十七号\",\"LawName\":\"防衛省の職員の俸給の切替えに関する省令\",\"LawNameKana\":\"ぼうえいしょうのしょくいんのほうきゅうのきりかえにかんするしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20261120,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261120,\"EnforcementComment\":\"\",\"LawId\":\"508M60002000027\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508M60002000027_20261120_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

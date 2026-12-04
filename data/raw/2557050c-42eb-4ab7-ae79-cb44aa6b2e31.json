@@ -1,0 +1,14 @@
+{
+  "changeId": "2557050c-42eb-4ab7-ae79-cb44aa6b2e31",
+  "sourceId": "egov-pubcomment-result-labor",
+  "sourceName": "e-Govパブコメ 結果公示（労働）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260213",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260213",
+  "title": "資金移動業者の口座への賃金支払に関する資金移動業者向けガイドライン（改正案）に関する意見募集の結果について",
+  "detectedAt": "2026-12-04T02:39:33.753Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/03 案の公示日：2026/10/16 受付締切日時：2026/11/16 23:59 命令等の公布日：2026/12/03 提出意見数：11 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省労働基準局賃金課\n電話：03-5253-1111（内線5677）",
+  "links": [],
+  "httpStatus": 200
+}

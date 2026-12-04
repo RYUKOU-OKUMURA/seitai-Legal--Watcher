@@ -1,0 +1,14 @@
+{
+  "changeId": "6a16d437-4929-44b4-891a-df40ef17b084",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508CO0000000356",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261204#508CO0000000356",
+  "title": "防衛省の職員の給与等に関する法律第四条第一項の学生及び生徒に支給する第二種初任給調整手当の特例に関する政令",
+  "detectedAt": "2026-12-04T02:39:33.753Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和八年政令第三百五十六号\",\"LawName\":\"防衛省の職員の給与等に関する法律第四条第一項の学生及び生徒に支給する第二種初任給調整手当の特例に関する政令\",\"LawNameKana\":\"ぼうえいしょうのしょくいんのきゅうよとうにかんするほうりつだいよんじょうだいいっこうのがくせいおよびせいとにしきゅうするだいにしゅしょにんきゅうちょうせいてあてのとくれいにかんするせいれい\",\"OldLawName\":\"\",\"PromulgationDate\":20261120,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261120,\"EnforcementComment\":\"\",\"LawId\":\"508CO0000000356\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508CO0000000356_20261120_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
