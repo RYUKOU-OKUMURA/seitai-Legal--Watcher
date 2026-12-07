@@ -1,0 +1,23 @@
+{
+  "changeId": "169e7343-ff50-48b0-ac3e-62a7e947afd8",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=235110037",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=235110037",
+  "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+  "detectedAt": "2026-12-07T10:41:52.639Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/07 受付締切日時：2027/01/12 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課乳肉水産基準係\n電話：03-3507-9351",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=235110037",
+      "error": "HTTP 403"
+    }
+  ]
+}

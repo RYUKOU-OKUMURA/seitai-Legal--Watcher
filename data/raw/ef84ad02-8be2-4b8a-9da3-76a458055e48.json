@@ -1,0 +1,14 @@
+{
+  "changeId": "ef84ad02-8be2-4b8a-9da3-76a458055e48",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:406M50000040095",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261207#406M50000040095",
+  "title": "発行者による上場株券等の公開買付けの開示に関する内閣府令",
+  "detectedAt": "2026-12-07T10:41:52.639Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成六年大蔵省令第九十五号\",\"LawName\":\"発行者による上場株券等の公開買付けの開示に関する内閣府令\",\"LawNameKana\":\"はっこうしゃによるじょうじょうかぶけんとうのこうかいかいつけのかいじにかんするないかくふれい\",\"OldLawName\":\"\",\"PromulgationDate\":19940919,\"AmendName\":\"発行者以外の者による株券等の公開買付けの開示に関する内閣府令等の一部を改正する内閣府令\",\"AmendNo\":\"令和七年内閣府令第六十九号\",\"AmendPromulgationDate\":20250704,\"EnforcementDate\":20260501,\"EnforcementComment\":\"\",\"LawId\":\"406M50000040095\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406M50000040095_20260501_507M60000002069\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
