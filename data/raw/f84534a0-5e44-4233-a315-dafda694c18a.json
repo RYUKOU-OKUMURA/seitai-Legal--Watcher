@@ -1,0 +1,14 @@
+{
+  "changeId": "f84534a0-5e44-4233-a315-dafda694c18a",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508M60000008057",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#508M60000008057",
+  "title": "令和八年度分の地方特例交付金の交付額の特例に関する省令",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和八年総務省令第五十七号\",\"LawName\":\"令和八年度分の地方特例交付金の交付額の特例に関する省令\",\"LawNameKana\":\"れいわはちねんどぶんのちほうとくれいこうふきんのこうふがくのとくれいにかんするしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20260401,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20260401,\"EnforcementDate\":20260407,\"EnforcementComment\":\"\",\"LawId\":\"508M60000008057\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508M60000008057_20260407_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

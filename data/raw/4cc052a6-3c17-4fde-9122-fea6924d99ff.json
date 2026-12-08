@@ -1,0 +1,14 @@
+{
+  "changeId": "4cc052a6-3c17-4fde-9122-fea6924d99ff",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:415CO0000000479",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#415CO0000000479",
+  "title": "独立行政法人国立高等専門学校機構法施行令",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成十五年政令第四百七十九号\",\"LawName\":\"独立行政法人国立高等専門学校機構法施行令\",\"LawNameKana\":\"どくりつぎょうせいほうじんこくりつこうとうせんもんがっこうきこうほうしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20031203,\"AmendName\":\"都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百五十五号\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261124,\"EnforcementComment\":\"\",\"LawId\":\"415CO0000000479\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=415CO0000000479_20261124_508CO0000000355\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

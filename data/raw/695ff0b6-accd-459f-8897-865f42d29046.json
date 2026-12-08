@@ -1,0 +1,14 @@
+{
+  "changeId": "695ff0b6-accd-459f-8897-865f42d29046",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:414CO0000000190",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#414CO0000000190",
+  "title": "都市再生特別措置法施行令",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成十四年政令第百九十号\",\"LawName\":\"都市再生特別措置法施行令\",\"LawNameKana\":\"としさいせいとくべつそちほうしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20020531,\"AmendName\":\"都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百五十五号\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261124,\"EnforcementComment\":\"\",\"LawId\":\"414CO0000000190\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=414CO0000000190_20261124_508CO0000000355\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

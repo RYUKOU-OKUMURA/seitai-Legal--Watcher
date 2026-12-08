@@ -1,0 +1,14 @@
+{
+  "changeId": "046e8206-9c5a-4c1c-99a6-558dbe0c3c43",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:410AC0000000104",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#410AC0000000104",
+  "title": "動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十年法律第百四号\",\"LawName\":\"動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律\",\"LawNameKana\":\"どうさんおよびさいけんのじょうとのたいこうようけんにかんするみんぽうのとくれいとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19980612,\"AmendName\":\"譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和七年法律第五十七号\",\"AmendPromulgationDate\":20250606,\"EnforcementDate\":\"\",\"EnforcementComment\":\"譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日\",\"LawId\":\"410AC0000000104\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410AC0000000104_20271205_507AC0000000057\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "38701cc0-9b71-43c5-8501-a20f819a111c",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:406CO0000000413",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#406CO0000000413",
+  "title": "不動産特定共同事業法施行令",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成六年政令第四百十三号\",\"LawName\":\"不動産特定共同事業法施行令\",\"LawNameKana\":\"ふどうさんとくていきょうどうじぎょうほうしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19941226,\"AmendName\":\"都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百五十五号\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261124,\"EnforcementComment\":\"\",\"LawId\":\"406CO0000000413\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406CO0000000413_20261124_508CO0000000355\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "ea6cf511-edfe-4d0f-a0f1-fedc3e997e0b",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:428CO0000000216",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#428CO0000000216",
+  "title": "成年後見制度利用促進委員会令",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成二十八年政令第二百十六号\",\"LawName\":\"成年後見制度利用促進委員会令\",\"LawNameKana\":\"せいねんこうけんせいどりようそくしんいいんかいれい\",\"OldLawName\":\"\",\"PromulgationDate\":20160509,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20160509,\"EnforcementDate\":20180401,\"EnforcementComment\":\"\",\"LawId\":\"428CO0000000216\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=428CO0000000216_20180401_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

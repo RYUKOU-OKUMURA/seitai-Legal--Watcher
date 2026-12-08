@@ -1,0 +1,14 @@
+{
+  "changeId": "68061103-56d5-4c19-9ca6-1f3ff36205b3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:337M50000400014",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#337M50000400014",
+  "title": "中小企業信用保険法施行規則",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十七年通商産業省令第十四号\",\"LawName\":\"中小企業信用保険法施行規則\",\"LawNameKana\":\"ちゅうしょうきぎょうしんようほけんほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19620327,\"AmendName\":\"中小企業信用保険法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十四号\",\"AmendPromulgationDate\":20261120,\"EnforcementDate\":20261120,\"EnforcementComment\":\"\",\"LawId\":\"337M50000400014\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=337M50000400014_20261120_508M60000400084\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

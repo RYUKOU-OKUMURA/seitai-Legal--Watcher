@@ -1,0 +1,14 @@
+{
+  "changeId": "14c4031c-c340-49da-bd4b-73f2f81cc077",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:339M50000002033",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#339M50000002033",
+  "title": "寒冷地手当支給規則",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十九年総理府令第三十三号\",\"LawName\":\"寒冷地手当支給規則\",\"LawNameKana\":\"かんれいちてあてしきゅうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19640814,\"AmendName\":\"寒冷地手当支給規則の一部を改正する内閣官房令\",\"AmendNo\":\"令和八年内閣官房令第十一号\",\"AmendPromulgationDate\":20261130,\"EnforcementDate\":20261201,\"EnforcementComment\":\"\",\"LawId\":\"339M50000002033\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=339M50000002033_20261201_508M60000001011\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

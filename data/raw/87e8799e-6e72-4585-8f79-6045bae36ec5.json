@@ -1,0 +1,14 @@
+{
+  "changeId": "87e8799e-6e72-4585-8f79-6045bae36ec5",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:428M60000002041",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261208#428M60000002041",
+  "title": "成年後見制度利用促進委員会事務局組織規則",
+  "detectedAt": "2026-12-08T12:33:10.610Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十八年内閣府令第四十一号\",\"LawName\":\"成年後見制度利用促進委員会事務局組織規則\",\"LawNameKana\":\"せいねんこうけんせいどりようそくしんいいんかいじむきょくそしききそく\",\"OldLawName\":\"\",\"PromulgationDate\":20160512,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20160512,\"EnforcementDate\":20180401,\"EnforcementComment\":\"\",\"LawId\":\"428M60000002041\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=428M60000002041_20180401_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
