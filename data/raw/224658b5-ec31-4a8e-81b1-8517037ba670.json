@@ -1,0 +1,15 @@
+{
+  "changeId": "224658b5-ec31-4a8e-81b1-8517037ba670",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:329AC0000000165",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#329AC0000000165",
+  "title": "自衛隊法",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第百六十五号\",\"LawName\":\"自衛隊法\",\"LawNameKana\":\"じえいたいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540609,\"AmendName\":\"警察官職務執行法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第九十一号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して六月を超えない範囲内において政令で定める日\",\"LawId\":\"329AC0000000165\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000165_20270608_508AC0000000091\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 自衛隊法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第百六十五号\",\"LawName\":\"自衛隊法\",\"LawNameKana\":\"じえいたいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540609,\"AmendName\":\"防衛省設置法等の一部を改正する法律\",\"AmendNo\":\"令和八年法律第五十三号\",\"AmendPromulgationDate\":20260703,\"EnforcementDate\":\"\",\"EnforcementComment\":\"令和九年三月三十一日までの間において政令で定める日\",\"LawId\":\"329AC0000000165\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000165_20270331_508AC0000000053\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第百六十五号\",\"LawName\":\"自衛隊法\",\"LawNameKana\":\"じえいたいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540609,\"AmendName\":\"警察官職務執行法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第九十一号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して六月を超えない範囲内において政令で定める日\",\"LawId\":\"329AC0000000165\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000165_20270608_508AC0000000091\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

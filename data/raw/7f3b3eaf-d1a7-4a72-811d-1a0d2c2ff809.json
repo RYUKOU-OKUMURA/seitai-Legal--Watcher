@@ -1,0 +1,14 @@
+{
+  "changeId": "7f3b3eaf-d1a7-4a72-811d-1a0d2c2ff809",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:503M60000A00006",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#503M60000A00006",
+  "title": "畜舎等の建築等及び利用の特例に関する法律施行規則",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和三年農林水産省・国土交通省令第六号\",\"LawName\":\"畜舎等の建築等及び利用の特例に関する法律施行規則\",\"LawNameKana\":\"ちくしゃとうのけんちくとうおよびりようのとくれいにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20211216,\"AmendName\":\"都市計画区域外の景観重要樹木及び景観協定に関する省令及び畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年農林水産省・国土交通省令第三号\",\"AmendPromulgationDate\":20261124,\"EnforcementDate\":20261124,\"EnforcementComment\":\"\",\"LawId\":\"503M60000A00006\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=503M60000A00006_20261124_508M60000A00003\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

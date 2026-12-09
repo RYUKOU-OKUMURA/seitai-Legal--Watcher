@@ -1,0 +1,14 @@
+{
+  "changeId": "a0eb16e6-c1ea-47df-ba0b-2835e763dc86",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:414AC0000000094",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#414AC0000000094",
+  "title": "独立行政法人エネルギー・金属鉱物資源機構法",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十四年法律第九十四号\",\"LawName\":\"独立行政法人エネルギー・金属鉱物資源機構法\",\"LawNameKana\":\"どくりつぎょうせいほうじんえねるぎーきんぞくこうぶつしげんきこうほう\",\"OldLawName\":\"独立行政法人石油天然ガス・金属鉱物資源機構法\",\"PromulgationDate\":20020726,\"AmendName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"AmendNo\":\"令和八年法律第九十二号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20280401,\"EnforcementComment\":\"\",\"LawId\":\"414AC0000000094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=414AC0000000094_20280401_508AC0000000092\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

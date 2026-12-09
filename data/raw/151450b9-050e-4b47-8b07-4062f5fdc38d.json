@@ -1,0 +1,14 @@
+{
+  "changeId": "151450b9-050e-4b47-8b07-4062f5fdc38d",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508AC0000000092",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#508AC0000000092",
+  "title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和八年法律第九十二号\",\"LawName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"LawNameKana\":\"げんゆとうのあんていてきなゆそうのかくほのためのしていすいろのりようのごうりかにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20261209,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20280401,\"EnforcementComment\":\"\",\"LawId\":\"508AC0000000092\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508AC0000000092_20280401_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

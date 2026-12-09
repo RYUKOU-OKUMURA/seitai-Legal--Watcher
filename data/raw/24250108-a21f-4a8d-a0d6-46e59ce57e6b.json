@@ -1,0 +1,14 @@
+{
+  "changeId": "24250108-a21f-4a8d-a0d6-46e59ce57e6b",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:327M50000020024",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#327M50000020024",
+  "title": "在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十七年外務省令第二十四号\",\"LawName\":\"在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則\",\"LawNameKana\":\"ざいがいこうかんにきんむするがいむこうむいんのとくしゅごがくてあてにかんするせいれいせこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19521003,\"AmendName\":\"在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年外務省令第二十五号\",\"AmendPromulgationDate\":20261125,\"EnforcementDate\":20261125,\"EnforcementComment\":\"\",\"LawId\":\"327M50000020024\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=327M50000020024_20261125_508M60000020025\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

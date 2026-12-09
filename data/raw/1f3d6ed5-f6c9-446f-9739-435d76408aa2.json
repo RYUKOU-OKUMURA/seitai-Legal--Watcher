@@ -1,0 +1,14 @@
+{
+  "changeId": "1f3d6ed5-f6c9-446f-9739-435d76408aa2",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:411AC0000000099",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#411AC0000000099",
+  "title": "経済産業省設置法",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第九十九号\",\"LawName\":\"経済産業省設置法\",\"LawNameKana\":\"けいざいさんぎょうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"AmendNo\":\"令和八年法律第九十二号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して六月を超えない範囲内において政令で定める日\",\"LawId\":\"411AC0000000099\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000099_20270608_508AC0000000092\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

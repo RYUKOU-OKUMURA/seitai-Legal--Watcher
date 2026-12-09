@@ -1,0 +1,14 @@
+{
+  "changeId": "75e1ea4b-90bc-4acb-9ba0-1a3df37b573d",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260291",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260291",
+  "title": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/08 受付締切日時：2027/01/07 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課（03-5253-1111）",
+  "links": [],
+  "httpStatus": 200
+}

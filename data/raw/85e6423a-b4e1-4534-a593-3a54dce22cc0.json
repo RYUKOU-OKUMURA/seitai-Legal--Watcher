@@ -1,0 +1,18 @@
+{
+  "changeId": "85e6423a-b4e1-4534-a593-3a54dce22cc0",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:431M60000180001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261209#431M60000180001",
+  "title": "医療法第三十条の二十三第二項第五号に規定する取組を定める省令",
+  "detectedAt": "2026-12-09T13:53:37.327Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成三十一年文部科学省・厚生労働省令第一号\",\"LawName\":\"医療法第三十条の二十三第二項第五号に規定する取組を定める省令\",\"LawNameKana\":\"いりょうほうだいさんじゅうじょうのにじゅさんだいにこうだいごごうにきていするとりくみをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20190328,\"AmendName\":\"医療法第三十条の二十三第二項第五号に規定する取組を定める省令の一部を改正する省令\",\"AmendNo\":\"令和八年文部科学省・厚生労働省令第五号\",\"AmendPromulgationDate\":20261126,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"431M60000180001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=431M60000180001_20270401_508M60000180005\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": []
+}
