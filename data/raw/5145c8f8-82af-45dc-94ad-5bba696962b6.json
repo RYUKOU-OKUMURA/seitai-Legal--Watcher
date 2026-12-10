@@ -1,0 +1,14 @@
+{
+  "changeId": "5145c8f8-82af-45dc-94ad-5bba696962b6",
+  "sourceId": "egov-pubcomment-result-welfare",
+  "sourceName": "e-Govパブコメ 結果公示（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000239",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000239",
+  "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令（案）に関する意見募集の結果について",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/09 案の公示日：2026/09/16 受付締切日時：2026/10/15 23:59 命令等の公布日：2026/12/09 提出意見数：4 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁支援局参事官（こども性暴力防止担当）付",
+  "links": [],
+  "httpStatus": 200
+}

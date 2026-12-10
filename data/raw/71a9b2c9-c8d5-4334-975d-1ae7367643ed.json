@@ -1,0 +1,14 @@
+{
+  "changeId": "71a9b2c9-c8d5-4334-975d-1ae7367643ed",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:507CO0000000134",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261211#507CO0000000134",
+  "title": "防衛特別法人税に関する政令",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和七年政令第百三十四号\",\"LawName\":\"防衛特別法人税に関する政令\",\"LawNameKana\":\"ぼうえいとくべつほうじんぜいにかんするせいれい\",\"OldLawName\":\"\",\"PromulgationDate\":20250331,\"AmendName\":\"防衛特別法人税に関する政令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第百五号\",\"AmendPromulgationDate\":20260331,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"507CO0000000134\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=507CO0000000134_20261211_508CO0000000105\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

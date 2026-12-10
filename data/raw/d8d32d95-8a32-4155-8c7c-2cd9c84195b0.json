@@ -1,0 +1,15 @@
+{
+  "changeId": "d8d32d95-8a32-4155-8c7c-2cd9c84195b0",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:411AC0000000099",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261211#411AC0000000099",
+  "title": "経済産業省設置法",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第九十九号\",\"LawName\":\"経済産業省設置法\",\"LawNameKana\":\"けいざいさんぎょうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律\",\"AmendNo\":\"令和七年法律第六十七号\",\"AmendPromulgationDate\":20250613,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"411AC0000000099\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000099_20261211_507AC0000000067\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 経済産業省設置法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第九十九号\",\"LawName\":\"経済産業省設置法\",\"LawNameKana\":\"けいざいさんぎょうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"AmendNo\":\"令和八年法律第九十二号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して六月を超えない範囲内において政令で定める日\",\"LawId\":\"411AC0000000099\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000099_20270608_508AC0000000092\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第九十九号\",\"LawName\":\"経済産業省設置法\",\"LawNameKana\":\"けいざいさんぎょうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律\",\"AmendNo\":\"令和七年法律第六十七号\",\"AmendPromulgationDate\":20250613,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"411AC0000000099\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000099_20261211_507AC0000000067\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

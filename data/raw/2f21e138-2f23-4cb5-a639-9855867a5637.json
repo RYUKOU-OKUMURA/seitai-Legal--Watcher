@@ -1,0 +1,23 @@
+{
+  "changeId": "2f21e138-2f23-4cb5-a639-9855867a5637",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=240000137",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=240000137",
+  "title": "「特定個人情報保護評価に関する規則の一部を改正する規則（案）」及び「特定個人情報保護評価指針の一部を改正する件（案）」に関する意見募集について",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/10 受付締切日時：2027/01/08 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：個人情報保護委員会事務局（監視・監督室保護評価班）\n03-6457-9680（代表）",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=240000137",
+      "error": "HTTP 403"
+    }
+  ]
+}

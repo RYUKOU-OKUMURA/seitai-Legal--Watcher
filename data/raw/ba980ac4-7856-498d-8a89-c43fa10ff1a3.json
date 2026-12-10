@@ -1,0 +1,15 @@
+{
+  "changeId": "ba980ac4-7856-498d-8a89-c43fa10ff1a3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:405M50000240001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261211#405M50000240001",
+  "title": "農業協同組合及び農業協同組合連合会の信用事業に関する命令",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成五年大蔵省・農林水産省令第一号\",\"LawName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令\",\"LawNameKana\":\"のうぎょうきょうどうくみあいおよびのうぎょうきょうどうくみあいれんごうかいのしんようじぎょうにかんするめいれい\",\"OldLawName\":\"\",\"PromulgationDate\":19930303,\"AmendName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令\",\"AmendNo\":\"令和八年内閣府・農林水産省令第九号\",\"AmendPromulgationDate\":20260709,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"405M50000240001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=405M50000240001_20261211_508M60000202009\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 農業協同組合及び農業協同組合連合会の信用事業に関する命令\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成五年大蔵省・農林水産省令第一号\",\"LawName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令\",\"LawNameKana\":\"のうぎょうきょうどうくみあいおよびのうぎょうきょうどうくみあいれんごうかいのしんようじぎょうにかんするめいれい\",\"OldLawName\":\"\",\"PromulgationDate\":19930303,\"AmendName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令\",\"AmendNo\":\"令和八年内閣府・農林水産省令第九号\",\"AmendPromulgationDate\":20260709,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"405M50000240001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=405M50000240001_20261211_508M60000202009\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成五年大蔵省・農林水産省令第一号\",\"LawName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令\",\"LawNameKana\":\"のうぎょうきょうどうくみあいおよびのうぎょうきょうどうくみあいれんごうかいのしんようじぎょうにかんするめいれい\",\"OldLawName\":\"\",\"PromulgationDate\":19930303,\"AmendName\":\"農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令\",\"AmendNo\":\"令和八年内閣府・農林水産省令第九号\",\"AmendPromulgationDate\":20260709,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"405M50000240001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=405M50000240001_20261211_508M60000202009\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "2c2ac24f-9d92-4fc4-825c-fc99f900c91b",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:507AC0000000067",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261211#507AC0000000067",
+  "title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和七年法律第六十七号\",\"LawName\":\"円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律\",\"LawNameKana\":\"えんかつなじぎょうさいせいをはかるためのじぎょうしゃのきんゆうきかんとうにたいするさいむのちょうせいのてつづきとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20250613,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20250613,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"507AC0000000067\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=507AC0000000067_20261211_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

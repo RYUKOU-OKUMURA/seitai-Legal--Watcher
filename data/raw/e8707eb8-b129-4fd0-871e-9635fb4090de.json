@@ -1,0 +1,23 @@
+{
+  "changeId": "e8707eb8-b129-4fd0-871e-9635fb4090de",
+  "sourceId": "egov-pubcomment-result-insurance",
+  "sourceName": "e-Govパブコメ 結果公示（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260297",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260297",
+  "title": "国民健康保険の国庫負担金等の算定に関する政令第五条第十三項第一号並びに同項第二号イ及びロの規定に基づき厚生労働大臣が定める値及び率の制定に際し、意見公募手続を実施しなかった理由について",
+  "detectedAt": "2026-12-10T16:06:30.353Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/09 案の公示日： 受付締切日時： 命令等の公布日：2026/12/09 提出意見数：0 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局国民健康保険課",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260297",
+      "error": "HTTP 403"
+    }
+  ]
+}
