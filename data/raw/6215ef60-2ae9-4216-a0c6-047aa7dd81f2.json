@@ -1,0 +1,14 @@
+{
+  "changeId": "6215ef60-2ae9-4216-a0c6-047aa7dd81f2",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000250",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000250",
+  "title": "児童手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに書面の出力に際し必要な事項及び内閣総理大臣が認める地方公共団体の児童手当システムに係る機能要件の標準又は帳票要件の標準の経過措置及び内閣総理大臣が認める地方公共団体の一部を改正する告示(案）に関する御意見の募集について",
+  "detectedAt": "2026-12-11T17:19:20.442Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/10 受付締切日時：2026/12/24 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁成育局成育環境課児童手当管理室",
+  "links": [],
+  "httpStatus": 200
+}
