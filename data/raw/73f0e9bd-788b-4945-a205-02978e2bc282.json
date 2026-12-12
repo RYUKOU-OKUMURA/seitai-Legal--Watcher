@@ -1,0 +1,14 @@
+{
+  "changeId": "73f0e9bd-788b-4945-a205-02978e2bc282",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495230481",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495230481",
+  "title": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+  "detectedAt": "2026-12-12T16:12:50.955Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/11 案の公示日：2024/04/01 受付締切日時：2024/06/14 23:59 命令等の公布日： 提出意見数：40 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬安全対策課\n03-3595-2435(内線2753)",
+  "links": [],
+  "httpStatus": 200
+}

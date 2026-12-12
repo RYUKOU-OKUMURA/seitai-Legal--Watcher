@@ -1,0 +1,14 @@
+{
+  "changeId": "f8b90186-1501-4336-9a6e-367213e3267a",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260293",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260293",
+  "title": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+  "detectedAt": "2026-12-12T16:12:50.955Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/11 案の公示日： 受付締切日時： 命令等の公布日：2026/12/11 提出意見数：0 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局医薬産業振興企画課",
+  "links": [],
+  "httpStatus": 200
+}

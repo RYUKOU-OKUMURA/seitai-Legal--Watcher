@@ -1,0 +1,14 @@
+{
+  "changeId": "d8e65208-633a-48aa-be2b-f9a6c59bae42",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260299",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260299",
+  "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+  "detectedAt": "2026-12-12T16:12:50.955Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/11 受付締切日時：2027/01/10 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局認知症施策・地域介護推進課",
+  "links": [],
+  "httpStatus": 200
+}
