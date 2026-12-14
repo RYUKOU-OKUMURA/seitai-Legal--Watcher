@@ -1,0 +1,14 @@
+{
+  "changeId": "d59376a4-e894-4d58-ac4c-129379e6e7e8",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260282",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260282",
+  "title": "療担規則及び薬担規則並びに療担基準に基づき厚生労働大臣が定める掲示事項等の一部を改正する件",
+  "detectedAt": "2026-12-14T16:32:57.130Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/14 案の公示日： 受付締切日時： 命令等の公布日：2026/12/14 提出意見数：0 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省保険局医療課",
+  "links": [],
+  "httpStatus": 200
+}

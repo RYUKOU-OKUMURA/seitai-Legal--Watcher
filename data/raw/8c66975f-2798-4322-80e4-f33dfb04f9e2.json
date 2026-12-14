@@ -1,0 +1,14 @@
+{
+  "changeId": "8c66975f-2798-4322-80e4-f33dfb04f9e2",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=550004450",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=550004450",
+  "title": "「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について",
+  "detectedAt": "2026-12-14T16:32:57.130Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/14 受付締切日時：2027/01/13 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：農林水産省消費・安全局食品安全政策課 \n電話：03-3502-8111（内線4459）",
+  "links": [],
+  "httpStatus": 200
+}
