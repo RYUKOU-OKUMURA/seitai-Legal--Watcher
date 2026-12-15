@@ -1,0 +1,14 @@
+{
+  "changeId": "1270a92f-2da2-4623-b525-aefd0475f607",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320032",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320032",
+  "title": "「ガス事業法施行規則の一部を改正する省令（案）等に対する意見募集について」に関する意見募集の結果について",
+  "detectedAt": "2026-12-15T20:58:01.176Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/14 案の公示日：2026/09/18 受付締切日時：2026/10/19 23:59 命令等の公布日：2026/12/14 提出意見数：6 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省産業保安・安全グループ　ガス安全室",
+  "links": [],
+  "httpStatus": 200
+}

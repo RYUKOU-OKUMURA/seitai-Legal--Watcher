@@ -713,3 +713,6 @@
 {"at":"2026-12-11T17:19:20.442Z","changeId":"b9ecb350-7e49-4745-9816-660c364d7a02","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
 {"at":"2026-12-12T16:12:50.955Z","changeId":"2294aa1c-8fea-4c1a-8e06-ed566d359ce2","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
 {"at":"2026-12-12T16:12:50.955Z","changeId":"fa1d2b16-783e-456d-b4a0-a3f8f1b5faf5","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
+{"at":"2026-12-15T20:58:01.176Z","changeId":"a595f13a-1418-4591-8bf8-c1484f26385c","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
+{"at":"2026-12-15T20:58:01.176Z","changeId":"9b41c863-4cb2-4463-a5e8-31686a346957","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
+{"at":"2026-12-15T20:58:01.176Z","changeId":"97eee9ac-8d9c-4370-ba3e-0353507fb605","status":"error","error":"[plan_required] Cloud Agent is not available for free users. Please upgrade to Pro."}
