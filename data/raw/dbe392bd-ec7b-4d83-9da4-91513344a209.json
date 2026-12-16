@@ -1,0 +1,14 @@
+{
+  "changeId": "dbe392bd-ec7b-4d83-9da4-91513344a209",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:429CO0000000290",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261216#429CO0000000290",
+  "title": "民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令",
+  "detectedAt": "2026-12-16T12:57:55.007Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成二十九年政令第二百九十号\",\"LawName\":\"民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令\",\"LawNameKana\":\"みんかんあっせんきかんによるようしえんぐみのあっせんにかかるじどうのほごとうにかんするほうりつせこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20171127,\"AmendName\":\"社会福祉法施行令等の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百六十九号\",\"AmendPromulgationDate\":20261202,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"429CO0000000290\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=429CO0000000290_20270401_508CO0000000369\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

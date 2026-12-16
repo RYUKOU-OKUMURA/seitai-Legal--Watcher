@@ -1,0 +1,14 @@
+{
+  "changeId": "f3cf1f5f-f074-4679-a255-34305f5b9f5e",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508CO0000000366",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261216#508CO0000000366",
+  "title": "ビスフェノールＡに対して課する不当廉売関税に関する政令",
+  "detectedAt": "2026-12-16T12:57:55.007Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和八年政令第三百六十六号\",\"LawName\":\"ビスフェノールＡに対して課する不当廉売関税に関する政令\",\"LawNameKana\":\"びすふぇのーるえーにたいしてかするふとうれんばいかんぜいにかんするせいれい\",\"OldLawName\":\"\",\"PromulgationDate\":20261202,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261202,\"EnforcementDate\":20261203,\"EnforcementComment\":\"\",\"LawId\":\"508CO0000000366\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508CO0000000366_20261203_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

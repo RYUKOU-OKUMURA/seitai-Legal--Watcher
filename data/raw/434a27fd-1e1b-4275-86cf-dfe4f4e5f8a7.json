@@ -1,0 +1,14 @@
+{
+  "changeId": "434a27fd-1e1b-4275-86cf-dfe4f4e5f8a7",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508CO0000000364",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261216#508CO0000000364",
+  "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨による災害についての激甚災害並びにこれに対し適用すべき措置の指定に関する政令",
+  "detectedAt": "2026-12-16T12:57:55.007Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和八年政令第三百六十四号\",\"LawName\":\"令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨による災害についての激甚災害並びにこれに対し適用すべき措置の指定に関する政令\",\"LawNameKana\":\"れいわはちねんごがつにじゅうさんにちからくがつさんじゅうにちまでのあいだのごううおよびぼうふううによるさいがいについてのげきじんさいがいならびにこれにたいしてきようすべきそちのしていにかんするせいれい\",\"OldLawName\":\"\",\"PromulgationDate\":20261202,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261202,\"EnforcementDate\":20261202,\"EnforcementComment\":\"\",\"LawId\":\"508CO0000000364\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508CO0000000364_20261202_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
