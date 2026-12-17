@@ -1,0 +1,14 @@
+{
+  "changeId": "f62be82f-344c-449b-b233-03ad7fba3c54",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320115",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320115",
+  "title": "冷凍保安規則等の一部を改正する省令（案）に対する意見募集の結果について",
+  "detectedAt": "2026-12-17T07:53:49.568Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/16 案の公示日：2026/10/27 受付締切日時：2026/11/25 23:59 命令等の公布日：2026/12/16 提出意見数：5 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ高圧ガス保安室",
+  "links": [],
+  "httpStatus": 200
+}
