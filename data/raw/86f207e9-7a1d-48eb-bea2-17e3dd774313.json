@@ -1,0 +1,15 @@
+{
+  "changeId": "86f207e9-7a1d-48eb-bea2-17e3dd774313",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:410AC0000000114",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#410AC0000000114",
+  "title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十年法律第百十四号\",\"LawName\":\"感染症の予防及び感染症の患者に対する医療に関する法律\",\"LawNameKana\":\"かんせんしょうのよぼうおよびかんせんしょうのかんじゃにたいするいりょうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19981002,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"410AC0000000114\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410AC0000000114_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 感染症の予防及び感染症の患者に対する医療に関する法律\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十年法律第百十四号\",\"LawName\":\"感染症の予防及び感染症の患者に対する医療に関する法律\",\"LawNameKana\":\"かんせんしょうのよぼうおよびかんせんしょうのかんじゃにたいするいりょうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19981002,\"AmendName\":\"民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第四十六号\",\"AmendPromulgationDate\":20260624,\"EnforcementDate\":\"\",\"EnforcementComment\":\"民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日\",\"LawId\":\"410AC0000000114\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410AC0000000114_20281223_508AC0000000046\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十年法律第百十四号\",\"LawName\":\"感染症の予防及び感染症の患者に対する医療に関する法律\",\"LawNameKana\":\"かんせんしょうのよぼうおよびかんせんしょうのかんじゃにたいするいりょうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19981002,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"410AC0000000114\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410AC0000000114_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

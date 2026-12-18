@@ -1,0 +1,14 @@
+{
+  "changeId": "9f643738-6e4c-4e4f-8afb-64fd749e5d20",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:503AC0000000084",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#503AC0000000084",
+  "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査並びに利用及び取得の規制等に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和三年法律第八十四号\",\"LawName\":\"重要施設周辺及び国境離島等における土地等の利用状況の調査並びに利用及び取得の規制等に関する法律\",\"LawNameKana\":\"じゅうようしせつしゅうへんおよびこっきょうりとうとうにおけるとちとうのりようじょうきょうのちょうさならびにりようおよびしゅとくのきせいとうにかんするほうりつ\",\"OldLawName\":\"重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律\",\"PromulgationDate\":20210623,\"AmendName\":\"重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律\",\"AmendNo\":\"令和八年法律第九十六号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して一年六月を超えない範囲内において政令で定める日\",\"LawId\":\"503AC0000000084\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=503AC0000000084_20280617_508AC0000000096\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

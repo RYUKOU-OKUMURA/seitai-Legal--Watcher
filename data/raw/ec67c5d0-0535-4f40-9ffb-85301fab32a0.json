@@ -1,0 +1,14 @@
+{
+  "changeId": "ec67c5d0-0535-4f40-9ffb-85301fab32a0",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:425AC0000000085",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#425AC0000000085",
+  "title": "再生医療等の安全性の確保等に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十五年法律第八十五号\",\"LawName\":\"再生医療等の安全性の確保等に関する法律\",\"LawNameKana\":\"さいせいいりょうとうのあんぜんせいのかくほとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20131127,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"425AC0000000085\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=425AC0000000085_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

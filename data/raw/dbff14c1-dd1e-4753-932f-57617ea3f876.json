@@ -1,0 +1,15 @@
+{
+  "changeId": "dbff14c1-dd1e-4753-932f-57617ea3f876",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:411AC0000000100",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#411AC0000000100",
+  "title": "国土交通省設置法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第百号\",\"LawName\":\"国土交通省設置法\",\"LawNameKana\":\"こくどこうつうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第百号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して三月を超えない範囲内において政令で定める日\",\"LawId\":\"411AC0000000100\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000100_20270317_508AC0000000100\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 国土交通省設置法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第百号\",\"LawName\":\"国土交通省設置法\",\"LawNameKana\":\"こくどこうつうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"建築物のエネルギー消費性能の向上等に関する法律の一部を改正する法律\",\"AmendNo\":\"令和八年法律第七十五号\",\"AmendPromulgationDate\":20260731,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して二年を超えない範囲内において政令で定める日\",\"LawId\":\"411AC0000000100\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000100_20280730_508AC0000000075\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第百号\",\"LawName\":\"国土交通省設置法\",\"LawNameKana\":\"こくどこうつうしょうせっちほう\",\"OldLawName\":\"\",\"PromulgationDate\":19990716,\"AmendName\":\"特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第百号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して三月を超えない範囲内において政令で定める日\",\"LawId\":\"411AC0000000100\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000100_20270317_508AC0000000100\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

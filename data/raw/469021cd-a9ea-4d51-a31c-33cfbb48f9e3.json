@@ -1,0 +1,14 @@
+{
+  "changeId": "469021cd-a9ea-4d51-a31c-33cfbb48f9e3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:423AC0000000108",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#423AC0000000108",
+  "title": "再生可能エネルギー電気の利用の促進に関する特別措置法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十三年法律第百八号\",\"LawName\":\"再生可能エネルギー電気の利用の促進に関する特別措置法\",\"LawNameKana\":\"さいせいかのうえねるぎーでんきのりようのそくしんにかんするとくべつそちほう\",\"OldLawName\":\"電気事業者による再生可能エネルギー電気の調達に関する特別措置法\",\"PromulgationDate\":20110830,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"423AC0000000108\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=423AC0000000108_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

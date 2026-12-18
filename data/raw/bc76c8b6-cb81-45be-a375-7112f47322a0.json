@@ -1,0 +1,14 @@
+{
+  "changeId": "bc76c8b6-cb81-45be-a375-7112f47322a0",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:323AC0000000109",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#323AC0000000109",
+  "title": "地方財政法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十三年法律第百九号\",\"LawName\":\"地方財政法\",\"LawNameKana\":\"ちほうざいせいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19480707,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"323AC0000000109\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323AC0000000109_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

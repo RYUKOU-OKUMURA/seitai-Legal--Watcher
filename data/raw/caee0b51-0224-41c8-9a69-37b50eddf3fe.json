@@ -1,0 +1,14 @@
+{
+  "changeId": "caee0b51-0224-41c8-9a69-37b50eddf3fe",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320120",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320120",
+  "title": "高圧ガス保安法に基づく指定完成検査機関等の指定について等の一部を改正する規程（案）に対する意見募集の結果について",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/17 案の公示日：2026/11/02 受付締切日時：2026/12/01 23:59 命令等の公布日：2026/12/17 提出意見数：4 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ高圧ガス保安室",
+  "links": [],
+  "httpStatus": 200
+}

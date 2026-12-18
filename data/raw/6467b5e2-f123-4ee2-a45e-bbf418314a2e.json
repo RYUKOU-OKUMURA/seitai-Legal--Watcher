@@ -1,0 +1,15 @@
+{
+  "changeId": "6467b5e2-f123-4ee2-a45e-bbf418314a2e",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:329AC0000000205",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#329AC0000000205",
+  "title": "日本中央競馬会法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第二百五号\",\"LawName\":\"日本中央競馬会法\",\"LawNameKana\":\"にほんちゅうおうけいばかいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540701,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"329AC0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000205_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 日本中央競馬会法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第二百五号\",\"LawName\":\"日本中央競馬会法\",\"LawNameKana\":\"にほんちゅうおうけいばかいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540701,\"AmendName\":\"日本中央競馬会法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第十一号\",\"AmendPromulgationDate\":20260331,\"EnforcementDate\":20260910,\"EnforcementComment\":\"\",\"LawId\":\"329AC0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000205_20260910_508AC0000000011\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第二百五号\",\"LawName\":\"日本中央競馬会法\",\"LawNameKana\":\"にほんちゅうおうけいばかいほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540701,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"329AC0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000205_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,15 @@
+{
+  "changeId": "6510fee9-3f0b-4c38-bdda-0100e7e8308c",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:425AC0000000027",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#425AC0000000027",
+  "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十五年法律第二十七号\",\"LawName\":\"行政手続における特定の個人を識別するための番号の利用等に関する法律\",\"LawNameKana\":\"ぎょうせいてつづきにおけるとくていのこじんをしきべつするためのばんごうのりようとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20130531,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"425AC0000000027\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=425AC0000000027_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 行政手続における特定の個人を識別するための番号の利用等に関する法律\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十五年法律第二十七号\",\"LawName\":\"行政手続における特定の個人を識別するための番号の利用等に関する法律\",\"LawNameKana\":\"ぎょうせいてつづきにおけるとくていのこじんをしきべつするためのばんごうのりようとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20130531,\"AmendName\":\"個人情報の保護に関する法律等の一部を改正する法律\",\"AmendNo\":\"令和八年法律第五十六号\",\"AmendPromulgationDate\":20260717,\"EnforcementDate\":20260717,\"EnforcementComment\":\"\",\"LawId\":\"425AC0000000027\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=425AC0000000027_20260717_508AC0000000056\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十五年法律第二十七号\",\"LawName\":\"行政手続における特定の個人を識別するための番号の利用等に関する法律\",\"LawNameKana\":\"ぎょうせいてつづきにおけるとくていのこじんをしきべつするためのばんごうのりようとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20130531,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"425AC0000000027\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=425AC0000000027_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "107f3667-b992-4d07-9dd0-222b328a9dc3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:340AC0000000144",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#340AC0000000144",
+  "title": "財産及び請求権に関する問題の解決並びに経済協力に関する日本国と大韓民国との間の協定第二条の実施に伴う大韓民国等の財産権に対する措置に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十年法律第百四十四号\",\"LawName\":\"財産及び請求権に関する問題の解決並びに経済協力に関する日本国と大韓民国との間の協定第二条の実施に伴う大韓民国等の財産権に対する措置に関する法律\",\"LawNameKana\":\"ざいさんおよびせいきゅうけんにかんするもんだいのかいけつならびにけいざいきょうりょくにかんするにほんこくとだいかんみんこくとのあいだのきょうていだいにじょうのじっしにともなうだいかんみんこくとうのざいさんけんにたいするそちにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19651217,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":19651217,\"EnforcementDate\":19651218,\"EnforcementComment\":\"\",\"LawId\":\"340AC0000000144\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=340AC0000000144_19651218_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":1}",
+  "links": [],
+  "httpStatus": 200
+}

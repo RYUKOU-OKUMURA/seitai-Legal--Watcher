@@ -1,0 +1,15 @@
+{
+  "changeId": "91ab7a3f-770b-4d30-a505-4b4ef4a43fec",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:414AC0000000094",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#414AC0000000094",
+  "title": "独立行政法人エネルギー・金属鉱物資源機構法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十四年法律第九十四号\",\"LawName\":\"独立行政法人エネルギー・金属鉱物資源機構法\",\"LawNameKana\":\"どくりつぎょうせいほうじんえねるぎーきんぞくこうぶつしげんきこうほう\",\"OldLawName\":\"独立行政法人石油天然ガス・金属鉱物資源機構法\",\"PromulgationDate\":20020726,\"AmendName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"AmendNo\":\"令和八年法律第九十二号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20280401,\"EnforcementComment\":\"\",\"LawId\":\"414AC0000000094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=414AC0000000094_20280401_508AC0000000092\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 独立行政法人エネルギー・金属鉱物資源機構法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十四年法律第九十四号\",\"LawName\":\"独立行政法人エネルギー・金属鉱物資源機構法\",\"LawNameKana\":\"どくりつぎょうせいほうじんえねるぎーきんぞくこうぶつしげんきこうほう\",\"OldLawName\":\"独立行政法人石油天然ガス・金属鉱物資源機構法\",\"PromulgationDate\":20020726,\"AmendName\":\"独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第九十四号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して三月を超えない範囲内において政令で定める日\",\"LawId\":\"414AC0000000094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=414AC0000000094_20270315_508AC0000000094\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十四年法律第九十四号\",\"LawName\":\"独立行政法人エネルギー・金属鉱物資源機構法\",\"LawNameKana\":\"どくりつぎょうせいほうじんえねるぎーきんぞくこうぶつしげんきこうほう\",\"OldLawName\":\"独立行政法人石油天然ガス・金属鉱物資源機構法\",\"PromulgationDate\":20020726,\"AmendName\":\"原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律\",\"AmendNo\":\"令和八年法律第九十二号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20280401,\"EnforcementComment\":\"\",\"LawId\":\"414AC0000000094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=414AC0000000094_20280401_508AC0000000092\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

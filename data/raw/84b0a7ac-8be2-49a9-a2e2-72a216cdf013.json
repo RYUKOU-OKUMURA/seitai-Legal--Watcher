@@ -1,0 +1,14 @@
+{
+  "changeId": "84b0a7ac-8be2-49a9-a2e2-72a216cdf013",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508AC0000000097",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#508AC0000000097",
+  "title": "法人等の実質的支配者に係る情報の把握等に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和八年法律第九十七号\",\"LawName\":\"法人等の実質的支配者に係る情報の把握等に関する法律\",\"LawNameKana\":\"ほうじんとうのじっしつてきしはいしゃにかかるじょうほうのはあくとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20261218,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して五年を超えない範囲内において政令で定める日\",\"LawId\":\"508AC0000000097\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508AC0000000097_20311217_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

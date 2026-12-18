@@ -1,0 +1,14 @@
+{
+  "changeId": "fb8ba4bd-8c99-4503-81d4-d087ae74dd63",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508AC0000000102",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#508AC0000000102",
+  "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和八年法律第百二号\",\"LawName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"LawNameKana\":\"そぜいおよびしゃかいほけんりょうによるふたんのけいげんのためのいんしょくりょうひんにかかるしょうひぜいりつのりんじてきなひきさげおよびしゅうぎょうしゃふたんけいげんしえんきんのしきゅうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20261218,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20290101,\"EnforcementComment\":\"\",\"LawId\":\"508AC0000000102\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508AC0000000102_20290101_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

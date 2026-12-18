@@ -1,0 +1,14 @@
+{
+  "changeId": "b7e40f82-f421-4cb7-ad48-3b2c03d9a3aa",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:327AC1000000151",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#327AC1000000151",
+  "title": "内航海運業法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十七年法律第百五十一号\",\"LawName\":\"内航海運業法\",\"LawNameKana\":\"ないこうかいうんぎょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19520527,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"327AC1000000151\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=327AC1000000151_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

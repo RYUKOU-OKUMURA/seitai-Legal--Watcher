@@ -1,0 +1,14 @@
+{
+  "changeId": "4b1484a7-e5b5-46f7-bbf7-013276e7190d",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:357AC1000000085",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#357AC1000000085",
+  "title": "北方領土問題等の解決の促進のための特別措置に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和五十七年法律第八十五号\",\"LawName\":\"北方領土問題等の解決の促進のための特別措置に関する法律\",\"LawNameKana\":\"ほっぽうりょうどもんだいとうのかいけつのそくしんのためのとくべつそちにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19820831,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"357AC1000000085\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=357AC1000000085_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

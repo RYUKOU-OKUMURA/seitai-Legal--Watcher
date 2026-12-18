@@ -1,0 +1,14 @@
+{
+  "changeId": "9cc02df6-289f-4789-9fb8-b8ac30aaeff3",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:424AC0000000052",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#424AC0000000052",
+  "title": "特定船舶に係る特定賠償義務履行担保契約等に関する特別措置法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成二十四年法律第五十二号\",\"LawName\":\"特定船舶に係る特定賠償義務履行担保契約等に関する特別措置法\",\"LawNameKana\":\"とくていせんぱくにかかるとくていばいしょうぎむりこうたんぽけいやくとうにかんするとくべつそちほう\",\"OldLawName\":\"特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法\",\"PromulgationDate\":20120627,\"AmendName\":\"特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律\",\"AmendNo\":\"令和八年法律第百号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して三月を超えない範囲内において政令で定める日\",\"LawId\":\"424AC0000000052\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=424AC0000000052_20270317_508AC0000000100\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

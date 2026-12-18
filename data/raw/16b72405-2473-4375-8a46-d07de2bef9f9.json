@@ -1,0 +1,15 @@
+{
+  "changeId": "16b72405-2473-4375-8a46-d07de2bef9f9",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:345AC0000000082",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#345AC0000000082",
+  "title": "地方道路公社法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十五年法律第八十二号\",\"LawName\":\"地方道路公社法\",\"LawNameKana\":\"ちほうどうろこうしゃほう\",\"OldLawName\":\"\",\"PromulgationDate\":19700520,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"345AC0000000082\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=345AC0000000082_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 地方道路公社法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十五年法律第八十二号\",\"LawName\":\"地方道路公社法\",\"LawNameKana\":\"ちほうどうろこうしゃほう\",\"OldLawName\":\"\",\"PromulgationDate\":19700520,\"AmendName\":\"地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律\",\"AmendNo\":\"令和八年法律第二十七号\",\"AmendPromulgationDate\":20260603,\"EnforcementDate\":20260903,\"EnforcementComment\":\"\",\"LawId\":\"345AC0000000082\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=345AC0000000082_20260903_508AC0000000027\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十五年法律第八十二号\",\"LawName\":\"地方道路公社法\",\"LawNameKana\":\"ちほうどうろこうしゃほう\",\"OldLawName\":\"\",\"PromulgationDate\":19700520,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"345AC0000000082\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=345AC0000000082_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

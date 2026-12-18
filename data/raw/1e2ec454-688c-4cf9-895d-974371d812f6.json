@@ -1,0 +1,14 @@
+{
+  "changeId": "1e2ec454-688c-4cf9-895d-974371d812f6",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:411AC0000000174",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#411AC0000000174",
+  "title": "国立研究開発法人防災科学技術研究所法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"平成十一年法律第百七十四号\",\"LawName\":\"国立研究開発法人防災科学技術研究所法\",\"LawNameKana\":\"こくりつけんきゅうかいはつほうじんぼうさいかがくぎじゅつけんきゅうしょほう\",\"OldLawName\":\"\",\"PromulgationDate\":19991222,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"411AC0000000174\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=411AC0000000174_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

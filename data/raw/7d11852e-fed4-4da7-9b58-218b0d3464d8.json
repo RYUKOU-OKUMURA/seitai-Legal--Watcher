@@ -1,0 +1,15 @@
+{
+  "changeId": "7d11852e-fed4-4da7-9b58-218b0d3464d8",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:342AC0000000081",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#342AC0000000081",
+  "title": "住民基本台帳法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十二年法律第八十一号\",\"LawName\":\"住民基本台帳法\",\"LawNameKana\":\"じゅうみんきほんだいちょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19670725,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"342AC0000000081\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=342AC0000000081_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 住民基本台帳法\n-{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十二年法律第八十一号\",\"LawName\":\"住民基本台帳法\",\"LawNameKana\":\"じゅうみんきほんだいちょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19670725,\"AmendName\":\"皇室典範等の一部を改正する法律\",\"AmendNo\":\"令和八年法律第六十六号\",\"AmendPromulgationDate\":20260724,\"EnforcementDate\":20261024,\"EnforcementComment\":\"\",\"LawId\":\"342AC0000000081\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=342AC0000000081_20261024_508AC0000000066\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十二年法律第八十一号\",\"LawName\":\"住民基本台帳法\",\"LawNameKana\":\"じゅうみんきほんだいちょうほう\",\"OldLawName\":\"\",\"PromulgationDate\":19670725,\"AmendName\":\"租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律\",\"AmendNo\":\"令和八年法律第百二号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"342AC0000000081\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=342AC0000000081_20270401_508AC0000000102\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

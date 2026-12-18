@@ -1,0 +1,14 @@
+{
+  "changeId": "8a100478-88ad-4c35-b14a-5f2c3d7599c5",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:329AC0000000162",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#329AC0000000162",
+  "title": "警察法",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和二十九年法律第百六十二号\",\"LawName\":\"警察法\",\"LawNameKana\":\"けいさつほう\",\"OldLawName\":\"\",\"PromulgationDate\":19540608,\"AmendName\":\"重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律\",\"AmendNo\":\"令和八年法律第九十六号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"公布の日から起算して一年六月を超えない範囲内において政令で定める日\",\"LawId\":\"329AC0000000162\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=329AC0000000162_20280617_508AC0000000096\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

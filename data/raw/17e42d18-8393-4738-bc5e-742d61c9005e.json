@@ -1,0 +1,14 @@
+{
+  "changeId": "17e42d18-8393-4738-bc5e-742d61c9005e",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320142",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320142",
+  "title": "認定完成検査実施者及び認定保安検査実施者の認定に係る事業所の体制の基準を定める告示を廃止する告示について",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/17 案の公示日： 受付締切日時： 命令等の公布日：2026/12/17 提出意見数：0 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ高圧ガス保安室",
+  "links": [],
+  "httpStatus": 200
+}

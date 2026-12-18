@@ -1,0 +1,14 @@
+{
+  "changeId": "bf3c797a-7afd-4e01-83b8-031824d5036f",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:360AC0000000088",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261218#360AC0000000088",
+  "title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律",
+  "detectedAt": "2026-12-18T07:29:05.722Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和六十年法律第八十八号\",\"LawName\":\"労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律\",\"LawNameKana\":\"ろうどうしゃはけんじぎょうのてきせいなうんえいのかくほおよびはけんろうどうしゃのほごとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19850705,\"AmendName\":\"法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律\",\"AmendNo\":\"令和八年法律第九十八号\",\"AmendPromulgationDate\":20261218,\"EnforcementDate\":\"\",\"EnforcementComment\":\"法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日\",\"LawId\":\"360AC0000000088\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=360AC0000000088_20280617_508AC0000000098\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
