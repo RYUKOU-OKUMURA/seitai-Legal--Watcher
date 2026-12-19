@@ -1,0 +1,23 @@
+{
+  "changeId": "af95f9e2-2d39-4c19-b0ff-dd059e785df4",
+  "sourceId": "egov-pubcomment-list-health",
+  "sourceName": "e-Govパブコメ 意見募集（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260308",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260308",
+  "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
+  "detectedAt": "2026-12-19T07:10:40.064Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/19 受付締切日時：2027/01/17 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局がん・疾病対策課",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260308",
+      "error": "HTTP 403"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "9f3fb4da-5c5a-402b-a113-96a180e2b05f",
+  "sourceId": "egov-pubcomment-result-labor",
+  "sourceName": "e-Govパブコメ 結果公示（労働）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260245",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260245",
+  "title": "雇用保険法施行規則の一部を改正する省令案に関する意見募集の結果について",
+  "detectedAt": "2026-12-19T07:10:40.064Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/18 案の公示日：2026/11/02 受付締切日時：2026/12/02 23:59 命令等の公布日：2026/12/18 提出意見数：13 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省職業安定局雇用政策課労働移動支援室\n代表番号：03-5253-1111（内線5787）",
+  "links": [],
+  "httpStatus": 200
+}

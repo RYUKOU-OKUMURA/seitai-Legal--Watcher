@@ -1,0 +1,14 @@
+{
+  "changeId": "25341b3e-d40e-469c-86e1-d93186f14df5",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320144",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320144",
+  "title": "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律施行規則の一部を改正する省令について",
+  "detectedAt": "2026-12-19T07:10:40.064Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/18 案の公示日： 受付締切日時： 命令等の公布日：2026/12/18 提出意見数：0 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ高圧ガス保安室",
+  "links": [],
+  "httpStatus": 200
+}

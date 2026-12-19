@@ -1,0 +1,23 @@
+{
+  "changeId": "2db53ee0-028a-403c-bfd1-194e95db10a2",
+  "sourceId": "egov-pubcomment-result-insurance",
+  "sourceName": "e-Govパブコメ 結果公示（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260131",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260131",
+  "title": "健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+  "detectedAt": "2026-12-19T07:10:40.064Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/18 案の公示日：2026/08/07 受付締切日時：2026/09/06 23:59 命令等の公布日：2026/12/18 提出意見数：16 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：厚生労働省保険局医療課",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260131",
+      "error": "HTTP 403"
+    }
+  ]
+}

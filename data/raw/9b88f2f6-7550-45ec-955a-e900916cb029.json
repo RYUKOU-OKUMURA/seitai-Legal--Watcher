@@ -1,0 +1,14 @@
+{
+  "changeId": "9b88f2f6-7550-45ec-955a-e900916cb029",
+  "sourceId": "egov-pubcomment-list-health",
+  "sourceName": "e-Govパブコメ 意見募集（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260307",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260307",
+  "title": "「歯科におけるオンライン診療の適切な実施に関する指針」の改訂（案）に関する御意見の募集について",
+  "detectedAt": "2026-12-19T07:10:40.064Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/18 受付締切日時：2026/12/24 00:00 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局歯科保健課",
+  "links": [],
+  "httpStatus": 200
+}
