@@ -1,0 +1,14 @@
+{
+  "changeId": "a84b3428-8337-443b-8869-92bc10cbe50c",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:342AC0000000149",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261221#342AC0000000149",
+  "title": "液化石油ガスの保安の確保及び取引の適正化に関する法律",
+  "detectedAt": "2026-12-21T08:01:53.866Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十二年法律第百四十九号\",\"LawName\":\"液化石油ガスの保安の確保及び取引の適正化に関する法律\",\"LawNameKana\":\"えきかせきゆがすのほあんのかくほおよびとりひきのてきせいかにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19671228,\"AmendName\":\"高圧ガス保安法等の一部を改正する法律\",\"AmendNo\":\"令和四年法律第七十四号\",\"AmendPromulgationDate\":20220622,\"EnforcementDate\":20261221,\"EnforcementComment\":\"\",\"LawId\":\"342AC0000000149\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=342AC0000000149_20261221_504AC0000000074\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

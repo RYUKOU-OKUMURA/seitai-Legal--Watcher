@@ -1,0 +1,14 @@
+{
+  "changeId": "40b6011d-e9eb-425e-98ce-79974dd0f46f",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320044",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=595320044",
+  "title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令案に対する意見公募の結果について",
+  "detectedAt": "2026-12-21T08:01:53.866Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/21 案の公示日：2026/10/26 受付締切日時：2026/11/24 23:59 命令等の公布日：2026/12/21 提出意見数：5 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省 大臣官房 産業保安・安全グループ 製品安全課",
+  "links": [],
+  "httpStatus": 200
+}
