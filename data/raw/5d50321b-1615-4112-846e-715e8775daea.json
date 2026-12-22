@@ -1,0 +1,14 @@
+{
+  "changeId": "5d50321b-1615-4112-846e-715e8775daea",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:343AC1000000089",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261222#343AC1000000089",
+  "title": "社会保険労務士法",
+  "detectedAt": "2026-12-22T08:09:16.569Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十三年法律第八十九号\",\"LawName\":\"社会保険労務士法\",\"LawNameKana\":\"しゃかいほけんろうむしほう\",\"OldLawName\":\"\",\"PromulgationDate\":19680603,\"AmendName\":\"社会保険労務士法の一部を改正する法律\",\"AmendNo\":\"令和七年法律第七十七号\",\"AmendPromulgationDate\":20250625,\"EnforcementDate\":20251001,\"EnforcementComment\":\"\",\"LawId\":\"343AC1000000089\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=343AC1000000089_20251001_507AC1000000077\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
