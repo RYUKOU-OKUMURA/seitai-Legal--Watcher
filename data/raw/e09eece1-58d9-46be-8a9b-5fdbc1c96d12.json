@@ -1,0 +1,14 @@
+{
+  "changeId": "e09eece1-58d9-46be-8a9b-5fdbc1c96d12",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:328M50000400010",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#328M50000400010",
+  "title": "経済産業省生産動態統計調査規則",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十八年通商産業省令第十号\",\"LawName\":\"経済産業省生産動態統計調査規則\",\"LawNameKana\":\"けいざいさんぎょうしょうせいさんどうたいとうけいちょうさきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19530401,\"AmendName\":\"経済産業省生産動態統計調査規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十七号\",\"AmendPromulgationDate\":20261210,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"328M50000400010\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=328M50000400010_20270101_508M60000400087\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

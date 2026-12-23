@@ -1,0 +1,14 @@
+{
+  "changeId": "fd4087f5-c54d-4f5e-965a-a4fd1a58e1e7",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:503M60000028003",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#503M60000028003",
+  "title": "第四十九回衆議院議員総選挙に係る在外公館等における在外投票の時間の特例を定める省令",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和三年総務省・外務省令第三号\",\"LawName\":\"第四十九回衆議院議員総選挙に係る在外公館等における在外投票の時間の特例を定める省令\",\"LawNameKana\":\"だいよんじゅうきゅうかいしゅうぎいんぎいんそうせんきょにかかるざいがいこうかんとうにおけるざいがいとうひょうのじかんのとくれいをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20211014,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20211014,\"EnforcementDate\":20211014,\"EnforcementComment\":\"\",\"LawId\":\"503M60000028003\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=503M60000028003_20211014_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

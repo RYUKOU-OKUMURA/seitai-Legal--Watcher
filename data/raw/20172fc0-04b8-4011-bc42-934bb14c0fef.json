@@ -1,0 +1,14 @@
+{
+  "changeId": "20172fc0-04b8-4011-bc42-934bb14c0fef",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260315",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260315",
+  "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/22 受付締切日時：2027/01/20 19:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省社会・援護局障害保健福祉部障害福祉課\n電話：03-5253-1111（内線3148）",
+  "links": [],
+  "httpStatus": 200
+}

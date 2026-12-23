@@ -1,0 +1,14 @@
+{
+  "changeId": "4e6baab4-9651-446c-bf1a-8ef1b96d54d6",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:505CO0000000125",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#505CO0000000125",
+  "title": "こども家庭庁組織令",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和五年政令第百二十五号\",\"LawName\":\"こども家庭庁組織令\",\"LawNameKana\":\"こどもかていちょうそしきれい\",\"OldLawName\":\"\",\"PromulgationDate\":20230330,\"AmendName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百七十三号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"505CO0000000125\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=505CO0000000125_20261225_508CO0000000373\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

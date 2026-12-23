@@ -1,0 +1,14 @@
+{
+  "changeId": "c12c213a-e571-4fe1-8580-12f19a1be7b5",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000252",
+  "title": "「青少年インターネット環境整備法の在り方等に関する報告書」等に対する意見募集について",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/22 受付締切日時：2027/01/21 18:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：こども家庭庁成育局安全対策課",
+  "links": [],
+  "httpStatus": 200
+}

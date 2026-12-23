@@ -1,0 +1,14 @@
+{
+  "changeId": "10e36ae4-cc5f-4d17-89c1-9b70302d4fcf",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:430M60000048001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#430M60000048001",
+  "title": "平成三十年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成三十年総務省・財務省令第一号\",\"LawName\":\"平成三十年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令\",\"LawNameKana\":\"へいせいさんじゅうねんどにけるちほうこうきょうだんたいきんゆうきこうほうふそくだいじゅうよんじょうのきていによりくににきぞくさせるものとするきんがくをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20180330,\"AmendName\":\"平成三十年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令の一部を改正する省令\",\"AmendNo\":\"平成三十一年総務省・財務省令第一号\",\"AmendPromulgationDate\":20190325,\"EnforcementDate\":20190325,\"EnforcementComment\":\"\",\"LawId\":\"430M60000048001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=430M60000048001_20190325_431M60000048001\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

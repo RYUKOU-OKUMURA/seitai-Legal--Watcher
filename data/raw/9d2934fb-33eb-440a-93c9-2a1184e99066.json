@@ -1,0 +1,15 @@
+{
+  "changeId": "9d2934fb-33eb-440a-93c9-2a1184e99066",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:327M50004000025",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#327M50004000025",
+  "title": "道路法施行規則",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十七年建設省令第二十五号\",\"LawName\":\"道路法施行規則\",\"LawNameKana\":\"どうろほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19520801,\"AmendName\":\"下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令\",\"AmendNo\":\"令和八年国土交通省令第九十三号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20270112,\"EnforcementComment\":\"\",\"LawId\":\"327M50004000025\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=327M50004000025_20270112_508M60000800093\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 道路法施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十七年建設省令第二十五号\",\"LawName\":\"道路法施行規則\",\"LawNameKana\":\"どうろほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19520801,\"AmendName\":\"道路法施行規則及び特定車両停留施設の構造及び設備の基準を定める省令の一部を改正する省令\",\"AmendNo\":\"令和八年国土交通省令第三十八号\",\"AmendPromulgationDate\":20260401,\"EnforcementDate\":20260401,\"EnforcementComment\":\"\",\"LawId\":\"327M50004000025\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=327M50004000025_20260401_508M60000800038\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十七年建設省令第二十五号\",\"LawName\":\"道路法施行規則\",\"LawNameKana\":\"どうろほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19520801,\"AmendName\":\"下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令\",\"AmendNo\":\"令和八年国土交通省令第九十三号\",\"AmendPromulgationDate\":20261209,\"EnforcementDate\":20270112,\"EnforcementComment\":\"\",\"LawId\":\"327M50004000025\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=327M50004000025_20270112_508M60000800093\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

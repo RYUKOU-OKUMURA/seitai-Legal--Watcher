@@ -1,0 +1,14 @@
+{
+  "changeId": "206223c3-ebdc-4714-849b-cb7daaf1bd89",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:504M60000028001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#504M60000028001",
+  "title": "令和四年七月二十五日に任期が満了することに伴う参議院議員の通常選挙に係る在外公館等における在外投票の時間の特例を定める省令",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和四年総務省・外務省令第一号\",\"LawName\":\"令和四年七月二十五日に任期が満了することに伴う参議院議員の通常選挙に係る在外公館等における在外投票の時間の特例を定める省令\",\"LawNameKana\":\"れいわよねんしちがつにじゅうごにちににんきがまんりょうすることにともなうさんぎいんぎいんのつうじょうせんきょにかかるざいがいこうかんとうにおけるざいがいとうひょうのじかんのとくれいをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20220616,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20220616,\"EnforcementDate\":20220616,\"EnforcementComment\":\"\",\"LawId\":\"504M60000028001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=504M60000028001_20220616_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

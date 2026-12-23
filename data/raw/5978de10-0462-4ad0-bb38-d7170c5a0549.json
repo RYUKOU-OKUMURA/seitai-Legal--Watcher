@@ -1,0 +1,14 @@
+{
+  "changeId": "5978de10-0462-4ad0-bb38-d7170c5a0549",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:503M60000028001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261223#503M60000028001",
+  "title": "令和三年四月二十五日に行われる参議院選挙区選出議員の再選挙又は補欠選挙に係る在外公館等における在外投票の時間の特例を定める省令",
+  "detectedAt": "2026-12-23T07:59:56.285Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和三年総務省・外務省令第一号\",\"LawName\":\"令和三年四月二十五日に行われる参議院選挙区選出議員の再選挙又は補欠選挙に係る在外公館等における在外投票の時間の特例を定める省令\",\"LawNameKana\":\"れいわさんねんしがつにじゅうごにちにおこなわれるさんぎいんせんきょくせんしゅつぎいんのさいせんきょまたはほけつせんきょにかかるざいがいこうかんとうにおけるざいがいとうひょうのじかんのとくれいをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20210406,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20210406,\"EnforcementDate\":20210406,\"EnforcementComment\":\"\",\"LawId\":\"503M60000028001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=503M60000028001_20210406_000000000000000\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
