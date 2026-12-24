@@ -1,0 +1,14 @@
+{
+  "changeId": "1a78111e-77bd-4a5e-822a-87bdbff2a258",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000254",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=141000254",
+  "title": "児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について",
+  "detectedAt": "2026-12-24T08:00:14.385Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/23 受付締切日時：2027/01/21 23:59 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁支援局障害児支援課企画法令係",
+  "links": [],
+  "httpStatus": 200
+}

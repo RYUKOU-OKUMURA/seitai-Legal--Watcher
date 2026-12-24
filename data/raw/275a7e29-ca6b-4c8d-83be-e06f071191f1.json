@@ -1,0 +1,23 @@
+{
+  "changeId": "275a7e29-ca6b-4c8d-83be-e06f071191f1",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=235110033",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=235110033",
+  "title": "「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬等（イミダクロプリド等５品目）の残留基準の改正）に関する御意見の募集の結果について",
+  "detectedAt": "2026-12-24T08:00:14.385Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/24 案の公示日：2026/08/20 受付締切日時：2026/09/18 23:59 命令等の公布日：2026/12/24 提出意見数：16 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課残留農薬等基準審査室\n電話：03-3507-9352",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=235110033",
+      "error": "HTTP 403"
+    }
+  ]
+}

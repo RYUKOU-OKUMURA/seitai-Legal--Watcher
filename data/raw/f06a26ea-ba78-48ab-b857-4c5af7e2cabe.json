@@ -1,0 +1,23 @@
+{
+  "changeId": "f06a26ea-ba78-48ab-b857-4c5af7e2cabe",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260251",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260251",
+  "title": "がん登録等の推進に関する法律施行規則の一部を改正する省令案に関する御意見の結果の募集について",
+  "detectedAt": "2026-12-24T08:00:14.385Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/23 案の公示日：2026/11/05 受付締切日時：2026/12/05 23:59 命令等の公布日：2026/12/23 提出意見数：7 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局がん・疾病対策課",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260251",
+      "error": "HTTP 403"
+    }
+  ]
+}
