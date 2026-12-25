@@ -1,0 +1,14 @@
+{
+  "changeId": "e5cf73d9-411f-4401-ac1a-150899e45731",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508M60000008128",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#508M60000008128",
+  "title": "豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和八年総務省令第百二十八号\",\"LawName\":\"豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令\",\"LawNameKana\":\"ごうせつちたいたいさくとくべつそちほうだいじゅうさんじょうのよんのよんにきていするじょはいせつにようするけいひをさだめるしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20261216,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20261216,\"EnforcementComment\":\"\",\"LawId\":\"508M60000008128\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508M60000008128_20261216_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

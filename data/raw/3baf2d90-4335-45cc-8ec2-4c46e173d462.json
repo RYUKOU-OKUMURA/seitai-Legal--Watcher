@@ -1,0 +1,14 @@
+{
+  "changeId": "3baf2d90-4335-45cc-8ec2-4c46e173d462",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:426M60000100061",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#426M60000100061",
+  "title": "家庭的保育事業等の設備及び運営に関する基準",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十六年厚生労働省令第六十一号\",\"LawName\":\"家庭的保育事業等の設備及び運営に関する基準\",\"LawNameKana\":\"かていてきほいくじぎょうとうのせつびおよびうんえいにかんするきじゅん\",\"OldLawName\":\"\",\"PromulgationDate\":20140430,\"AmendName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則\",\"AmendNo\":\"令和七年内閣府令第百四号\",\"AmendPromulgationDate\":20251225,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"426M60000100061\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=426M60000100061_20261225_507M60000002104\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "9aae0e9f-2b23-401a-acde-fdb1949259a9",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261030",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=095261030",
+  "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案に関する御意見の募集について",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/25 受付締切日時：2027/01/23 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：内閣府政策統括官（経済安全保障担当）",
+  "links": [],
+  "httpStatus": 200
+}

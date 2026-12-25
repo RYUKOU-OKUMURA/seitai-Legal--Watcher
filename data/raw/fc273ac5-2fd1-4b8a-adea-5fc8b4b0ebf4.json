@@ -1,0 +1,14 @@
+{
+  "changeId": "fc273ac5-2fd1-4b8a-adea-5fc8b4b0ebf4",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:507M60000002001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#507M60000002001",
+  "title": "乳児等通園支援事業の設備及び運営に関する基準",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和七年内閣府令第一号\",\"LawName\":\"乳児等通園支援事業の設備及び運営に関する基準\",\"LawNameKana\":\"にゅうじとうつうえんしえんじぎょうのせつびおよびうんえいにかんするきじゅん\",\"OldLawName\":\"\",\"PromulgationDate\":20250114,\"AmendName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則\",\"AmendNo\":\"令和七年内閣府令第百四号\",\"AmendPromulgationDate\":20251225,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"507M60000002001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=507M60000002001_20261225_507M60000002104\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

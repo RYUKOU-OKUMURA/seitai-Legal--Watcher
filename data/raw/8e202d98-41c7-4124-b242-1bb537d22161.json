@@ -1,0 +1,14 @@
+{
+  "changeId": "8e202d98-41c7-4124-b242-1bb537d22161",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:410M50400000013",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#410M50400000013",
+  "title": "指定自動車教習所等の教習の基準の細目に関する規則",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"規則\",\"LawNo\":\"平成十年国家公安委員会規則第十三号\",\"LawName\":\"指定自動車教習所等の教習の基準の細目に関する規則\",\"LawNameKana\":\"していじどうしゃきょうしゅうじょとうのきょうしゅうのきじゅんのさいもくにかんするきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19980811,\"AmendName\":\"指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則\",\"AmendNo\":\"令和八年国家公安委員会規則第二十二号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"410M50400000013\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410M50400000013_20261211_508M60400000022\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "6751208a-f0f6-41c0-8d5b-f4c603b6ed5d",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:507CO0000000440",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#507CO0000000440",
+  "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行令",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"令和七年政令第四百四十号\",\"LawName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行令\",\"LawNameKana\":\"がっこうせっちしゃとうおよびみんかんきょういくほいくとうじぎょうしゃによるじどうたいしょうせいぼうりょくとうのぼうしとうのためのそちにかんするほうりつしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20251224,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20251224,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"507CO0000000440\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=507CO0000000440_20261225_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

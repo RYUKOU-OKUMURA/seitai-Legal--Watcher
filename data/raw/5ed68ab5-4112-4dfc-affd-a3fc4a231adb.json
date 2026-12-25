@@ -1,0 +1,14 @@
+{
+  "changeId": "5ed68ab5-4112-4dfc-affd-a3fc4a231adb",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:506AC0000000069",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#506AC0000000069",
+  "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"令和六年法律第六十九号\",\"LawName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律\",\"LawNameKana\":\"がっこうせっちしゃとうおよびみんかんきょういくほいくとうじぎょうしゃによるじどうたいしょうせいぼうりょくとうのぼうしとうのためのそちにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":20240626,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20240626,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"506AC0000000069\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=506AC0000000069_20261225_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

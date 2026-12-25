@@ -1,0 +1,15 @@
+{
+  "changeId": "3aa7d9e3-0d3d-4f20-a796-5e37fccfc471",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:323M40000100063",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#323M40000100063",
+  "title": "児童福祉施設の設備及び運営に関する基準",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十三年厚生省令第六十三号\",\"LawName\":\"児童福祉施設の設備及び運営に関する基準\",\"LawNameKana\":\"じどうふくししせつのせつびおよびうんえいにかんするきじゅん\",\"OldLawName\":\"\",\"PromulgationDate\":19481229,\"AmendName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則\",\"AmendNo\":\"令和七年内閣府令第百四号\",\"AmendPromulgationDate\":20251225,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"323M40000100063\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323M40000100063_20261225_507M60000002104\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 児童福祉施設の設備及び運営に関する基準\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十三年厚生省令第六十三号\",\"LawName\":\"児童福祉施設の設備及び運営に関する基準\",\"LawNameKana\":\"じどうふくししせつのせつびおよびうんえいにかんするきじゅん\",\"OldLawName\":\"\",\"PromulgationDate\":19481229,\"AmendName\":\"児童福祉施設の設備及び運営に関する基準及び放課後児童健全育成事業の設備及び運営に関する基準の一部を改正する内閣府令\",\"AmendNo\":\"令和八年内閣府令第九十号\",\"AmendPromulgationDate\":20261001,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"323M40000100063\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323M40000100063_20270401_508M60000002090\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十三年厚生省令第六十三号\",\"LawName\":\"児童福祉施設の設備及び運営に関する基準\",\"LawNameKana\":\"じどうふくししせつのせつびおよびうんえいにかんするきじゅん\",\"OldLawName\":\"\",\"PromulgationDate\":19481229,\"AmendName\":\"学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則\",\"AmendNo\":\"令和七年内閣府令第百四号\",\"AmendPromulgationDate\":20251225,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"323M40000100063\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=323M40000100063_20261225_507M60000002104\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

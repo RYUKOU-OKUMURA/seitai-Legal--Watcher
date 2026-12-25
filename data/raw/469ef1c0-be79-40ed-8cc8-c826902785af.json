@@ -1,0 +1,14 @@
+{
+  "changeId": "469ef1c0-be79-40ed-8cc8-c826902785af",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260193",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260193",
+  "title": "日本薬局方外生薬規格2026（案）に関する御意見募集の結果について",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/10/06 受付締切日時：2026/11/05 00:00 命令等の公布日：2026/12/25 提出意見数：7 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課\n電話：０３－５２５３－１１１１（内線２７４１）",
+  "links": [],
+  "httpStatus": 200
+}

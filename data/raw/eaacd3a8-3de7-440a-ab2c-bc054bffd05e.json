@@ -1,0 +1,15 @@
+{
+  "changeId": "eaacd3a8-3de7-440a-ab2c-bc054bffd05e",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:322M40000010094",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261225#322M40000010094",
+  "title": "戸籍法施行規則",
+  "detectedAt": "2026-12-25T08:18:25.921Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十二年司法省令第九十四号\",\"LawName\":\"戸籍法施行規則\",\"LawNameKana\":\"こせきほうせこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19471229,\"AmendName\":\"戸籍法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年法務省令第十八号\",\"AmendPromulgationDate\":20260326,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"322M40000010094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=322M40000010094_20261225_508M60000010018\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 戸籍法施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十二年司法省令第九十四号\",\"LawName\":\"戸籍法施行規則\",\"LawNameKana\":\"こせきほうせこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19471229,\"AmendName\":\"戸籍法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年法務省令第四十三号\",\"AmendPromulgationDate\":20260626,\"EnforcementDate\":20260626,\"EnforcementComment\":\"\",\"LawId\":\"322M40000010094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=322M40000010094_20260626_508M60000010043\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十二年司法省令第九十四号\",\"LawName\":\"戸籍法施行規則\",\"LawNameKana\":\"こせきほうせこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19471229,\"AmendName\":\"戸籍法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年法務省令第十八号\",\"AmendPromulgationDate\":20260326,\"EnforcementDate\":20261225,\"EnforcementComment\":\"\",\"LawId\":\"322M40000010094\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=322M40000010094_20261225_508M60000010018\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}
