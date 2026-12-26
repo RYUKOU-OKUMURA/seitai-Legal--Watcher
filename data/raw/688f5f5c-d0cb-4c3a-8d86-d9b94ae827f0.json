@@ -1,0 +1,14 @@
+{
+  "changeId": "688f5f5c-d0cb-4c3a-8d86-d9b94ae827f0",
+  "sourceId": "egov-pubcomment-result-welfare",
+  "sourceName": "e-Govパブコメ 結果公示（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000244",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000244",
+  "title": "児童福祉施設の設備及び運営に関する基準の一部を改正する内閣府令案に関する御意見の募集の結果について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/11/02 受付締切日時：2026/12/01 23:59 命令等の公布日：2026/12/25 提出意見数：362 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁成育局保育政策課企画法令第一係",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,23 @@
+{
+  "changeId": "f497baa2-f013-4ab8-b87b-03b2e56ceeab",
+  "sourceId": "egov-pubcomment-list-health",
+  "sourceName": "e-Govパブコメ 意見募集（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260335",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260335",
+  "title": "「臓器の移植に関する法律」の運用に関する指針の一部改正及び「脳死下での臓器提供事例に係る検証会議」における検証方法の見直しについて",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/25 受付締切日時：2027/01/24 23:59 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局難病対策課移植医療対策推進室",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260335",
+      "error": "HTTP 403"
+    }
+  ]
+}

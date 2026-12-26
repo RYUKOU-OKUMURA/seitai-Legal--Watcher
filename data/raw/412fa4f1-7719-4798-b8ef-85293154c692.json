@@ -1,0 +1,14 @@
+{
+  "changeId": "412fa4f1-7719-4798-b8ef-85293154c692",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260328",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260328",
+  "title": "介護保険法施行規則及び東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する省令の一部を改正する省令案及び厚生労働大臣が定める地域案に関する御意見の募集について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/25 受付締切日時：2027/01/05 00:00 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：厚生労働省老健局介護保険計画課\n電話：03-3595-2890",
+  "links": [],
+  "httpStatus": 200
+}

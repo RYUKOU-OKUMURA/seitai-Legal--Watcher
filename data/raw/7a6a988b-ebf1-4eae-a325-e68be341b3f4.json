@@ -1,0 +1,14 @@
+{
+  "changeId": "7a6a988b-ebf1-4eae-a325-e68be341b3f4",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320135",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320135",
+  "title": "電気用品安全法施行令の一部を改正する政令案に対する意見公募",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/25 受付締切日時：2027/01/23 17:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省大臣官房産業保安・安全グループ　製品安全課　パブリックコメント担当",
+  "links": [],
+  "httpStatus": 200
+}

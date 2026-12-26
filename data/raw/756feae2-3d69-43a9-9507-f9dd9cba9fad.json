@@ -1,0 +1,14 @@
+{
+  "changeId": "756feae2-3d69-43a9-9507-f9dd9cba9fad",
+  "sourceId": "egov-pubcomment-result-labor",
+  "sourceName": "e-Govパブコメ 結果公示（労働）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260217",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260217",
+  "title": "男女雇用機会均等対策基本方針",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/10/09 受付締切日時：2026/11/07 23:59 命令等の公布日： 提出意見数：55 カテゴリー：労働 問合せ先（所管省庁・部局名等）：厚生労働省雇用環境・均等局雇用機会均等課\n電話：03-5253-1111（内線 7846）",
+  "links": [],
+  "httpStatus": 200
+}

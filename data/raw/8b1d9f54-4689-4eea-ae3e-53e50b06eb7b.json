@@ -1,0 +1,15 @@
+{
+  "changeId": "8b1d9f54-4689-4eea-ae3e-53e50b06eb7b",
+  "sourceId": "egov-pubcomment-list-insurance",
+  "sourceName": "e-Govパブコメ 意見募集（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260290",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260290",
+  "title": "厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "updated",
+  "bodyExcerpt": "案の公示日：2026/12/24 受付締切日時：2027/01/24 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：年金局事業管理課法令係",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について\n-案の公示日：2026/12/24 受付締切日時：2027/01/23 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：年金局事業管理課法令係\n+案の公示日：2026/12/24 受付締切日時：2027/01/24 23:59 カテゴリー：社会保険 問合せ先（所管省庁・部局名等）：年金局事業管理課法令係\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

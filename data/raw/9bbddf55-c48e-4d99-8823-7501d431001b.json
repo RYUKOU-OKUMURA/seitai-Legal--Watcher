@@ -1,0 +1,23 @@
+{
+  "changeId": "9bbddf55-c48e-4d99-8823-7501d431001b",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260209",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260209",
+  "title": "健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係告示の整備に関する告示案に関する意見募集結果について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/10/15 受付締切日時：2026/11/16 19:00 命令等の公布日：2026/12/25 提出意見数：7 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局医療経営改革課",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": [
+    {
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260209",
+      "error": "HTTP 403"
+    }
+  ]
+}

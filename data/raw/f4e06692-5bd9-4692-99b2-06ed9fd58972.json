@@ -1,0 +1,14 @@
+{
+  "changeId": "f4e06692-5bd9-4692-99b2-06ed9fd58972",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320149",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320149",
+  "title": "電気用品の技術上の基準を定める省令の解釈について及び電気用品の範囲等の解釈についての一部を改正する通達（案）等に対する意見公募",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "案の公示日：2026/12/25 受付締切日時：2027/01/23 17:00 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省産業保安・安全グループ　製品安全課　パブリックコメント担当",
+  "links": [],
+  "httpStatus": 200
+}

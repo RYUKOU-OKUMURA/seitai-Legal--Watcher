@@ -1,0 +1,14 @@
+{
+  "changeId": "e8e74a51-9582-4513-930c-c646be51be27",
+  "sourceId": "egov-pubcomment-result-welfare",
+  "sourceName": "e-Govパブコメ 結果公示（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000245",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=141000245",
+  "title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令案に関する御意見の募集の結果について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/11/02 受付締切日時：2026/12/01 23:59 命令等の公布日：2026/12/25 提出意見数：10 カテゴリー：社会福祉 問合せ先（所管省庁・部局名等）：こども家庭庁成育局保育政策課企画法令第一係",
+  "links": [],
+  "httpStatus": 200
+}

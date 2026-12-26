@@ -1,0 +1,14 @@
+{
+  "changeId": "8912d779-2917-427f-bade-1bfb964dd0e0",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "rss:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260211",
+  "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260211",
+  "title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則の一部を改正する省令案に関する意見募集の結果について",
+  "detectedAt": "2026-12-26T07:56:52.792Z",
+  "changeType": "new",
+  "bodyExcerpt": "結果の公示日：2026/12/25 案の公示日：2026/10/27 受付締切日時：2026/11/27 18:00 命令等の公布日：2026/12/25 提出意見数：12 カテゴリー：厚生 問合せ先（所管省庁・部局名等）：厚生労働省医政局医療経営改革課",
+  "links": [],
+  "httpStatus": 200
+}
