@@ -1,0 +1,14 @@
+{
+  "changeId": "98ef21aa-e3fa-4c19-a25d-1dae42d65fb7",
+  "sourceId": "egov-pubcomment-result-welfare",
+  "sourceName": "e-Govパブコメ 結果公示（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-result-welfare",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_result_0000000049.xml",
+  "title": "e-Govパブコメ 結果公示（社会福祉）（取得失敗）",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

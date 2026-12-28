@@ -1,0 +1,14 @@
+{
+  "changeId": "b377dd49-c54a-4ed5-b75d-cde91e997cd1",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:347CO0000000156",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#347CO0000000156",
+  "title": "沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"昭和四十七年政令第百五十六号\",\"LawName\":\"沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令\",\"LawNameKana\":\"おきなわのふっきにともなうろうどうしょうかんけいほうれいのてきようのとくべつそちとうにかんするせいれい\",\"OldLawName\":\"\",\"PromulgationDate\":19720501,\"AmendName\":\"労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令\",\"AmendNo\":\"令和八年政令第三百八十号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20310401,\"EnforcementComment\":\"\",\"LawId\":\"347CO0000000156\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=347CO0000000156_20310401_508CO0000000380\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

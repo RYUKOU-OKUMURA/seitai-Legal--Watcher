@@ -1,0 +1,14 @@
+{
+  "changeId": "0644e8a5-f05a-46b5-9b83-90f1df847760",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:406CO0000000265",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#406CO0000000265",
+  "title": "行政手続法施行令",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成六年政令第二百六十五号\",\"LawName\":\"行政手続法施行令\",\"LawNameKana\":\"ぎょうせいてつづきほうせこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19940805,\"AmendName\":\"労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百七十六号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"406CO0000000265\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406CO0000000265_20270401_508CO0000000376\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

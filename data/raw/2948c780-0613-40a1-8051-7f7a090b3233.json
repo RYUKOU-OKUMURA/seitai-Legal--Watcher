@@ -1,0 +1,14 @@
+{
+  "changeId": "2948c780-0613-40a1-8051-7f7a090b3233",
+  "sourceId": "egov-pubcomment-list-welfare",
+  "sourceName": "e-Govパブコメ 意見募集（社会福祉）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-list-welfare",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_list_0000000049.xml",
+  "title": "e-Govパブコメ 意見募集（社会福祉）（取得失敗）",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

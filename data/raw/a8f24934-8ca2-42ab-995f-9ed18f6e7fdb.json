@@ -1,0 +1,14 @@
+{
+  "changeId": "a8f24934-8ca2-42ab-995f-9ed18f6e7fdb",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:331CO0000000248",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#331CO0000000248",
+  "title": "労働保険審査官及び労働保険審査会法施行令",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"昭和三十一年政令第二百四十八号\",\"LawName\":\"労働保険審査官及び労働保険審査会法施行令\",\"LawNameKana\":\"ろうどうほけんしんさかんおよびろうどうほけんしんさかいほうしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19560727,\"AmendName\":\"労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令\",\"AmendNo\":\"令和八年政令第三百七十六号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"331CO0000000248\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=331CO0000000248_20270401_508CO0000000376\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

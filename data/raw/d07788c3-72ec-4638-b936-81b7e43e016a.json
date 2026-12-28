@@ -1,0 +1,15 @@
+{
+  "changeId": "d07788c3-72ec-4638-b936-81b7e43e016a",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:417M60001000022",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#417M60001000022",
+  "title": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成十七年環境省令第二十二号\",\"LawName\":\"下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令\",\"LawNameKana\":\"げすいどうほうだいよんじゅうじょうだいにこうのきていによりちほうかんきょうきょくちょうにいにんするけんげんをさだめるしょうれい\",\"OldLawName\":\"下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令\",\"PromulgationDate\":20050920,\"AmendName\":\"下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令の一部を改正する省令の一部を改正する省令\",\"AmendNo\":\"令和八年環境省令第三十二号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20261216,\"EnforcementComment\":\"\",\"LawId\":\"417M60001000022\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=417M60001000022_20261216_508M60001000032\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成十七年環境省令第二十二号\",\"LawName\":\"下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令\",\"LawNameKana\":\"げすいどうほうだいよんじゅうじょうだいにこうのきていによりちほうかんきょうきょくちょうにいにんするけんげんをさだめるしょうれい\",\"OldLawName\":\"下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令\",\"PromulgationDate\":20050920,\"AmendName\":\"環境省設置法の一部を改正する法律の施行に伴う環境省関係省令の整備に関する省令\",\"AmendNo\":\"令和八年環境省令第十九号\",\"AmendPromulgationDate\":20260630,\"EnforcementDate\":20260701,\"EnforcementComment\":\"\",\"LawId\":\"417M60001000022\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=417M60001000022_20260701_508M60001000019\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成十七年環境省令第二十二号\",\"LawName\":\"下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令\",\"LawNameKana\":\"げすいどうほうだいよんじゅうじょうだいにこうのきていによりちほうかんきょうきょくちょうにいにんするけんげんをさだめるしょうれい\",\"OldLawName\":\"下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令\",\"PromulgationDate\":20050920,\"AmendName\":\"下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令の一部を改正する省令の一部を改正する省令\",\"AmendNo\":\"令和八年環境省令第三十二号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20261216,\"EnforcementComment\":\"\",\"LawId\":\"417M60001000022\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=417M60001000022_20261216_508M60001000032\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

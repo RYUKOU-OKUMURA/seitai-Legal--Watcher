@@ -1,0 +1,14 @@
+{
+  "changeId": "fcc1485c-9f35-4f6a-a1c2-e6eab886df7a",
+  "sourceId": "egov-pubcomment-result-health",
+  "sourceName": "e-Govパブコメ 結果公示（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-result-health",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_result_0000000048.xml",
+  "title": "e-Govパブコメ 結果公示（厚生）（取得失敗）",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

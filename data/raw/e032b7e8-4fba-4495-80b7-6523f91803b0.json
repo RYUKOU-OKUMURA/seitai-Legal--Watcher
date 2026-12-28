@@ -1,0 +1,14 @@
+{
+  "changeId": "e032b7e8-4fba-4495-80b7-6523f91803b0",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:345M50000400097",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#345M50000400097",
+  "title": "ガス事業法施行規則",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和四十五年通商産業省令第九十七号\",\"LawName\":\"ガス事業法施行規則\",\"LawNameKana\":\"がすじぎょうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19701009,\"AmendName\":\"ガス事業法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第九十号\",\"AmendPromulgationDate\":20261214,\"EnforcementDate\":20261214,\"EnforcementComment\":\"\",\"LawId\":\"345M50000400097\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=345M50000400097_20261214_508M60000400090\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

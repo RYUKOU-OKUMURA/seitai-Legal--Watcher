@@ -1,0 +1,15 @@
+{
+  "changeId": "27de40b2-897f-4bf8-85ac-24a0c2e76576",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:328M50000040011",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#328M50000040011",
+  "title": "酒税の保全及び酒類業組合等に関する法律施行規則",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十八年大蔵省令第十一号\",\"LawName\":\"酒税の保全及び酒類業組合等に関する法律施行規則\",\"LawNameKana\":\"しゅぜいのほぜんおよびしゅるいぎょうくみあいとうにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19530306,\"AmendName\":\"酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年財務省令第六十七号\",\"AmendPromulgationDate\":20261217,\"EnforcementDate\":20261217,\"EnforcementComment\":\"\",\"LawId\":\"328M50000040011\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=328M50000040011_20261217_508M60000040067\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 酒税の保全及び酒類業組合等に関する法律施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十八年大蔵省令第十一号\",\"LawName\":\"酒税の保全及び酒類業組合等に関する法律施行規則\",\"LawNameKana\":\"しゅぜいのほぜんおよびしゅるいぎょうくみあいとうにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19530306,\"AmendName\":\"酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令\",\"AmendNo\":\"令和六年財務省令第三十二号\",\"AmendPromulgationDate\":20240330,\"EnforcementDate\":20260901,\"EnforcementComment\":\"\",\"LawId\":\"328M50000040011\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=328M50000040011_20260901_506M60000040032\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十八年大蔵省令第十一号\",\"LawName\":\"酒税の保全及び酒類業組合等に関する法律施行規則\",\"LawNameKana\":\"しゅぜいのほぜんおよびしゅるいぎょうくみあいとうにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19530306,\"AmendName\":\"酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年財務省令第六十七号\",\"AmendPromulgationDate\":20261217,\"EnforcementDate\":20261217,\"EnforcementComment\":\"\",\"LawId\":\"328M50000040011\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=328M50000040011_20261217_508M60000040067\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

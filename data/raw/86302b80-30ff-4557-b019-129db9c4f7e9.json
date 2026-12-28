@@ -1,0 +1,19 @@
+{
+  "changeId": "86302b80-30ff-4557-b019-129db9c4f7e9",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:401CO0000000205",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#401CO0000000205",
+  "title": "地域における医療及び介護の総合的な確保の促進に関する法律施行令",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成元年政令第二百五号\",\"LawName\":\"地域における医療及び介護の総合的な確保の促進に関する法律施行令\",\"LawNameKana\":\"ちいきにおけるいりょうおよびかいごのそうごうてきなかくほのそくしんにかんするほうりつしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19890630,\"AmendName\":\"地域における医療及び介護の総合的な確保の促進に関する法律施行令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百八十一号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"401CO0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=401CO0000000205_20270401_508CO0000000381\",\"EnforcementFlg\":0,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 地域における医療及び介護の総合的な確保の促進に関する法律施行令\n-{\"LawTypeName\":\"政令\",\"LawNo\":\"平成元年政令第二百五号\",\"LawName\":\"地域における医療及び介護の総合的な確保の促進に関する法律施行令\",\"LawNameKana\":\"ちいきにおけるいりょうおよびかいごのそうごうてきなかくほのそくしんにかんするほうりつしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19890630,\"AmendName\":\"医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令\",\"AmendNo\":\"令和八年政令第二百七十四号\",\"AmendPromulgationDate\":20260911,\"EnforcementDate\":20261001,\"EnforcementComment\":\"\",\"LawId\":\"401CO0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=401CO0000000205_20261001_508CO0000000274\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"政令\",\"LawNo\":\"平成元年政令第二百五号\",\"LawName\":\"地域における医療及び介護の総合的な確保の促進に関する法律施行令\",\"LawNameKana\":\"ちいきにおけるいりょうおよびかいごのそうごうてきなかくほのそくしんにかんするほうりつしこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19890630,\"AmendName\":\"地域における医療及び介護の総合的な確保の促進に関する法律施行令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百八十一号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20270401,\"EnforcementComment\":\"\",\"LawId\":\"401CO0000000205\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=401CO0000000205_20270401_508CO0000000381\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200,
+  "pdfExcerpts": [],
+  "pdfErrors": [],
+  "linkedExcerpts": [],
+  "linkedErrors": []
+}

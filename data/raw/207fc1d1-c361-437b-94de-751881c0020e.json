@@ -1,0 +1,15 @@
+{
+  "changeId": "207fc1d1-c361-437b-94de-751881c0020e",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:426M60000400001",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#426M60000400001",
+  "title": "経済産業省関係産業競争力強化法施行規則",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十六年経済産業省令第一号\",\"LawName\":\"経済産業省関係産業競争力強化法施行規則\",\"LawNameKana\":\"けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20140117,\"AmendName\":\"経済産業省関係産業競争力強化法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十九号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"426M60000400001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=426M60000400001_20261211_508M60000400089\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 経済産業省関係産業競争力強化法施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十六年経済産業省令第一号\",\"LawName\":\"経済産業省関係産業競争力強化法施行規則\",\"LawNameKana\":\"けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20140117,\"AmendName\":\"経済産業省関係産業競争力強化法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十三号\",\"AmendPromulgationDate\":20261119,\"EnforcementDate\":20261120,\"EnforcementComment\":\"\",\"LawId\":\"426M60000400001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=426M60000400001_20261120_508M60000400083\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十六年経済産業省令第一号\",\"LawName\":\"経済産業省関係産業競争力強化法施行規則\",\"LawNameKana\":\"けいざいさんぎょうしょうかんけいさんぎょうきょうそうりょくきょうかほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20140117,\"AmendName\":\"経済産業省関係産業競争力強化法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十九号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20261211,\"EnforcementComment\":\"\",\"LawId\":\"426M60000400001\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=426M60000400001_20261211_508M60000400089\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

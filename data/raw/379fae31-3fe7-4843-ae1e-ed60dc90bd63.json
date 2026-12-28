@@ -1,0 +1,14 @@
+{
+  "changeId": "379fae31-3fe7-4843-ae1e-ed60dc90bd63",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:341M50000400052",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20261228#341M50000400052",
+  "title": "液化石油ガス保安規則",
+  "detectedAt": "2026-12-28T08:59:10.887Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和四十一年通商産業省令第五十二号\",\"LawName\":\"液化石油ガス保安規則\",\"LawNameKana\":\"えきかせきゆがすほあんきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19660525,\"AmendName\":\"冷凍保安規則等の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第九十二号\",\"AmendPromulgationDate\":20261216,\"EnforcementDate\":20261217,\"EnforcementComment\":\"\",\"LawId\":\"341M50000400052\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=341M50000400052_20261217_508M60000400092\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
