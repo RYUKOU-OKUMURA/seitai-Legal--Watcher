@@ -1,0 +1,14 @@
+{
+  "changeId": "bde67c77-9d7a-4a7a-afbb-a3e0dc33f33b",
+  "sourceId": "egov-pubcomment-result-safety",
+  "sourceName": "e-Govパブコメ 結果公示（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-result-safety",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_result_0000000004.xml",
+  "title": "e-Govパブコメ 結果公示（国民生活）（取得失敗）",
+  "detectedAt": "2026-12-29T08:55:38.396Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "2140e881-b773-4748-ab9a-dcfadaa365eb",
+  "sourceId": "egov-pubcomment-list-safety",
+  "sourceName": "e-Govパブコメ 意見募集（国民生活）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-list-safety",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_list_0000000004.xml",
+  "title": "e-Govパブコメ 意見募集（国民生活）（取得失敗）",
+  "detectedAt": "2026-12-29T08:55:38.396Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

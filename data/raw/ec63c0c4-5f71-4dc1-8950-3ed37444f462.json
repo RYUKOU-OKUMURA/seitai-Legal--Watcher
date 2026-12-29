@@ -1,0 +1,14 @@
+{
+  "changeId": "ec63c0c4-5f71-4dc1-8950-3ed37444f462",
+  "sourceId": "egov-pubcomment-result-insurance",
+  "sourceName": "e-Govパブコメ 結果公示（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-result-insurance",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_result_0000000050.xml",
+  "title": "e-Govパブコメ 結果公示（社会保険）（取得失敗）",
+  "detectedAt": "2026-12-29T08:55:38.396Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}
