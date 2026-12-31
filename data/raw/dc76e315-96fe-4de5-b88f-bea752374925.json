@@ -1,0 +1,14 @@
+{
+  "changeId": "dc76e315-96fe-4de5-b88f-bea752374925",
+  "sourceId": "egov-pubcomment-list-labor",
+  "sourceName": "e-Govパブコメ 意見募集（労働）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-list-labor",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_list_0000000046.xml",
+  "title": "e-Govパブコメ 意見募集（労働）（取得失敗）",
+  "detectedAt": "2026-12-31T08:45:37.477Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}
