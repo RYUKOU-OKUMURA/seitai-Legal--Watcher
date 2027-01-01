@@ -1,0 +1,14 @@
+{
+  "changeId": "d7076100-10a0-4299-8056-31012b58ceef",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:427M60000100137",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#427M60000100137",
+  "title": "がん登録等の推進に関する法律施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成二十七年厚生労働省令第百三十七号\",\"LawName\":\"がん登録等の推進に関する法律施行規則\",\"LawNameKana\":\"がんとうろくとうのすいしんにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20150909,\"AmendName\":\"がん登録等の推進に関する法律施行規則等の一部を改正する省令\",\"AmendNo\":\"令和八年厚生労働省令第十五号\",\"AmendPromulgationDate\":20260219,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"427M60000100137\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=427M60000100137_20270101_508M60000100015\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

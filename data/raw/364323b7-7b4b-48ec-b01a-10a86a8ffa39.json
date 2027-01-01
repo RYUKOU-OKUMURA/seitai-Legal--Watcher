@@ -1,0 +1,14 @@
+{
+  "changeId": "364323b7-7b4b-48ec-b01a-10a86a8ffa39",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:412CO0000000250",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#412CO0000000250",
+  "title": "財務省組織令",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成十二年政令第二百五十号\",\"LawName\":\"財務省組織令\",\"LawNameKana\":\"ざいむしょうそしきれい\",\"OldLawName\":\"\",\"PromulgationDate\":20000607,\"AmendName\":\"防衛特別所得税に関する政令\",\"AmendNo\":\"令和八年政令第百六号\",\"AmendPromulgationDate\":20260331,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"412CO0000000250\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=412CO0000000250_20270101_508CO0000000106\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

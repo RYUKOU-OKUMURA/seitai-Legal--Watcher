@@ -1,0 +1,14 @@
+{
+  "changeId": "fb96d01c-1d8b-4302-b964-56e00cc65b83",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:508M60000040027",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#508M60000040027",
+  "title": "防衛特別所得税に関する省令",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"令和八年財務省令第二十七号\",\"LawName\":\"防衛特別所得税に関する省令\",\"LawNameKana\":\"ぼうえいとくべつしょとくぜいにかんするしょうれい\",\"OldLawName\":\"\",\"PromulgationDate\":20260331,\"AmendName\":\"\",\"AmendNo\":\"\",\"AmendPromulgationDate\":20260331,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"508M60000040027\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=508M60000040027_20270101_000000000000000\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

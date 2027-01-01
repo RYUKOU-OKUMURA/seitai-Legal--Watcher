@@ -1,0 +1,14 @@
+{
+  "changeId": "87a03002-ea77-4c04-87dd-d95ec415b3e1",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:410M50000040043",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#410M50000040043",
+  "title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成十年大蔵省令第四十三号\",\"LawName\":\"電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律施行規則\",\"LawNameKana\":\"でんしけいさんきをしようしてさくせいするこくぜいかんけいちょうぼしょるいのほぞんほうほうとうのとくれいにかんするほうりつしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19980331,\"AmendName\":\"電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律施行規則の一部を改正する省令\",\"AmendNo\":\"令和七年財務省令第二十八号\",\"AmendPromulgationDate\":20250331,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"410M50000040043\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=410M50000040043_20270101_507M60000040028\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

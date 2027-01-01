@@ -1,0 +1,14 @@
+{
+  "changeId": "fda4e4d0-081b-44e3-a47f-8c880185f229",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:341M50000040055",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#341M50000040055",
+  "title": "関税法施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和四十一年大蔵省令第五十五号\",\"LawName\":\"関税法施行規則\",\"LawNameKana\":\"かんぜいほうせこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19660928,\"AmendName\":\"関税法施行規則の一部を改正する省令\",\"AmendNo\":\"令和七年財務省令第六十四号\",\"AmendPromulgationDate\":20251001,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"341M50000040055\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=341M50000040055_20270101_507M60000040064\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

@@ -1,0 +1,14 @@
+{
+  "changeId": "6cd13a75-f1d2-4e96-835d-1cfcfd7c0b68",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:336RJNJ09034000",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#336RJNJ09034000",
+  "title": "人事院規則九―三四（初任給調整手当）",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"規則\",\"LawNo\":\"昭和三十六年人事院規則九―三四\",\"LawName\":\"人事院規則九―三四（初任給調整手当）\",\"LawNameKana\":\"じんじいんきそくきゅうのさんじゅうよんしょにんきゅうちょうせいてあて\",\"OldLawName\":\"\",\"PromulgationDate\":19610331,\"AmendName\":\"人事院規則九―三四（初任給調整手当）の一部を改正する人事院規則\",\"AmendNo\":\"令和八年人事院規則九―三四―三七\",\"AmendPromulgationDate\":20261118,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"336RJNJ09034000\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=336RJNJ09034000_20270101_508RJNJ09034037\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

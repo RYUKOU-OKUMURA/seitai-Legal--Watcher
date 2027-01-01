@@ -1,0 +1,14 @@
+{
+  "changeId": "b01e5112-e971-4239-ba31-e8dc3708e2d7",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:332M50000800030",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#332M50000800030",
+  "title": "危険物船舶運送及び貯蔵規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十二年運輸省令第三十号\",\"LawName\":\"危険物船舶運送及び貯蔵規則\",\"LawNameKana\":\"きけんぶつせんぱくうんそうおよびちょぞうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19570820,\"AmendName\":\"危険物船舶運送及び貯蔵規則の一部を改正する省令\",\"AmendNo\":\"令和八年国土交通省令第九十一号\",\"AmendPromulgationDate\":20261130,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"332M50000800030\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=332M50000800030_20270101_508M60000800091\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

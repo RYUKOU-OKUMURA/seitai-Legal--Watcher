@@ -1,0 +1,15 @@
+{
+  "changeId": "42d7c03b-1636-4cbf-9fa1-4cf660d9a18f",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:335M50000400013",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#335M50000400013",
+  "title": "商標法施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十五年通商産業省令第十三号\",\"LawName\":\"商標法施行規則\",\"LawNameKana\":\"しょうひょうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19600308,\"AmendName\":\"商標法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十八号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"335M50000400013\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=335M50000400013_20270101_508M60000400088\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 商標法施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十五年通商産業省令第十三号\",\"LawName\":\"商標法施行規則\",\"LawNameKana\":\"しょうひょうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19600308,\"AmendName\":\"商標法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十八号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"335M50000400013\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=335M50000400013_20270101_508M60000400088\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十五年通商産業省令第十三号\",\"LawName\":\"商標法施行規則\",\"LawNameKana\":\"しょうひょうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19600308,\"AmendName\":\"商標法施行規則の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十八号\",\"AmendPromulgationDate\":20261211,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"335M50000400013\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=335M50000400013_20270101_508M60000400088\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

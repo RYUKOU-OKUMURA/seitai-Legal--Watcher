@@ -1,0 +1,14 @@
+{
+  "changeId": "ccb30631-2248-487d-8ae1-724c3acdfb8d",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:344AC0000000046",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#344AC0000000046",
+  "title": "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"法律\",\"LawNo\":\"昭和四十四年法律第四十六号\",\"LawName\":\"租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律\",\"LawNameKana\":\"そぜいじょうやくとうのじっしにともなうしょとくぜいほうほうじんぜいほうおよびちほうぜいほうのとくれいとうにかんするほうりつ\",\"OldLawName\":\"\",\"PromulgationDate\":19690617,\"AmendName\":\"所得税法等の一部を改正する法律\",\"AmendNo\":\"令和八年法律第十二号\",\"AmendPromulgationDate\":20260331,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"344AC0000000046\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=344AC0000000046_20270101_508AC0000000012\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

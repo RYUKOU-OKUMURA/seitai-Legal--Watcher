@@ -1,0 +1,15 @@
+{
+  "changeId": "d2a42c66-420a-410d-869c-0acac5b37af9",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:326M50010000035",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#326M50010000035",
+  "title": "家畜伝染病予防法施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十六年農林省令第三十五号\",\"LawName\":\"家畜伝染病予防法施行規則\",\"LawNameKana\":\"かちくでんせんびょうよぼうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19510531,\"AmendName\":\"家畜伝染病予防法施行規則等の一部を改正する等の省令\",\"AmendNo\":\"令和八年農林水産省令第四十七号\",\"AmendPromulgationDate\":20260629,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"326M50010000035\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=326M50010000035_20270101_508M60000200047\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 家畜伝染病予防法施行規則\n-{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十六年農林省令第三十五号\",\"LawName\":\"家畜伝染病予防法施行規則\",\"LawNameKana\":\"かちくでんせんびょうよぼうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19510531,\"AmendName\":\"家畜伝染病予防法施行規則等の一部を改正する等の省令\",\"AmendNo\":\"令和八年農林水産省令第四十七号\",\"AmendPromulgationDate\":20260629,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"326M50010000035\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=326M50010000035_20270101_508M60000200047\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和二十六年農林省令第三十五号\",\"LawName\":\"家畜伝染病予防法施行規則\",\"LawNameKana\":\"かちくでんせんびょうよぼうほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19510531,\"AmendName\":\"家畜伝染病予防法施行規則等の一部を改正する等の省令\",\"AmendNo\":\"令和八年農林水産省令第四十七号\",\"AmendPromulgationDate\":20260629,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"326M50010000035\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=326M50010000035_20270101_508M60000200047\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

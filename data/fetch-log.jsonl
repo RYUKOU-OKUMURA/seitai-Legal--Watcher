@@ -14498,3 +14498,95 @@
 {"at":"2026-12-31T08:45:37.477Z","sourceId":"mhlw-judo-senmon-iinkai","targetKey":"https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126707.html","httpStatus":200,"changeType":"none"}
 {"at":"2026-12-31T08:45:37.477Z","sourceId":"mhlw-ahaki-senmon-iinkai","targetKey":"https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126708.html","httpStatus":200,"changeType":"none"}
 {"at":"2026-12-31T08:45:37.477Z","sourceId":"caa-hyoji-sochimeirei","targetKey":"https://www.caa.go.jp/policies/policy/representation/fair_labeling/release","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"mhlw-news","targetKey":"https://www.mhlw.go.jp/stf/houdou/houdou_list_202701.html","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"caa-press","targetKey":"https://www.caa.go.jp/","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-list-safety","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-list-labor","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-list-health","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-list-welfare","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-list-insurance","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-result-safety","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-result-labor","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-result-health","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-result-welfare","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-pubcomment-result-insurance","error":"HTTP 403"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:325AC0000000073","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:409AC0000000110","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:323AC1000000194","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:322AC0000000067","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:329AC0000000061","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:410AC0000000025","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:363AC0000000108","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:347AC0000000057","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:360AC0000000088","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:425AC0000000027","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:505AC0000000069","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:344AC0000000046","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:423AC0000000117","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340AC0000000033","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340AC0000000034","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:332AC0000000026","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:325AC0000000226","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:329AC0000000165","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:401AC0000000064","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:424AC0000000031","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:323AC0000000068","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:427CO0000000378","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:325CO0000000245","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:352CO0000000220","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340CO0000000096","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:332CO0000000043","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:424CO0000000016","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:507CO0000000134","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:412CO0000000250","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:329CO0000000051","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:508CO0000000106","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:406CO0000000371","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:350CO0000000277","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:326M50000800071","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:337M50000800049","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:426M60000800013","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:326M50000800074","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:344M50002000024","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:363M50000040053","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:410M50000040043","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:341M50000040055","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:412M50000400411","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:357M50000002006","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:347M50002000032","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:361M50002000020","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:427M60000100137","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:325M50000100021","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:401M50000100034","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340M50000040011","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:332M50000040015","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:424M60000040006","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:508M60000040027","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340M50000040049","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340M50000040012","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:426M6000000A005","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:506M60004008009","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:357M50000040030","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:326M50010000035","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:329M50000002023","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:359M50000002005","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:329M50000040039","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:403M50000040054","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:355M50000400030","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:406M50000008045","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:350M50000008017","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:340M50000400050","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:353M50000400006","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:332M50000800030","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:328M50000400010","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:335M50000400013","httpStatus":200,"changeType":"updated"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"egov-law-api","targetKey":"api:egov-law-api:336RJNJ09034000","httpStatus":200,"changeType":"new"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"ncij-kokumin","targetKey":"https://www.kokusen.go.jp/","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"kanto-koshinetsu-judo","targetKey":"https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shinsei/shido_kansa/judo/index.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"tokyo-sejutsusho","targetKey":"https://www.hokeniryo.metro.tokyo.lg.jp/iryo/shikaku/anmamassa-jisiatuharikyuujyuudou","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"kanagawa-sejutsusho","targetKey":"https://www.pref.kanagawa.jp/docs/f6z/cnt/f3795/index.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"mhlw-jyosei","targetKey":"https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/jyuudou/index.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"mhlw-ahaki-ryoyohi","targetKey":"https://www.mhlw.go.jp/bunya/iryouhoken/jyuudou/oshirase.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"mhlw-judo-senmon-iinkai","targetKey":"https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126707.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"mhlw-ahaki-senmon-iinkai","targetKey":"https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126708.html","httpStatus":200,"changeType":"none"}
+{"at":"2027-01-01T08:59:45.287Z","sourceId":"caa-hyoji-sochimeirei","targetKey":"https://www.caa.go.jp/policies/policy/representation/fair_labeling/release","httpStatus":200,"changeType":"none"}

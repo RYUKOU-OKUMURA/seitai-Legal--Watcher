@@ -1,0 +1,14 @@
+{
+  "changeId": "2a60074a-0289-45e6-a977-c2a06c4916a1",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:337M50000800049",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#337M50000800049",
+  "title": "指定自動車整備事業規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和三十七年運輸省令第四十九号\",\"LawName\":\"指定自動車整備事業規則\",\"LawNameKana\":\"していじどうしゃせいびじぎょうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19620926,\"AmendName\":\"自動車整備士技能検定規則等の一部を改正する省令\",\"AmendNo\":\"令和四年国土交通省令第四十六号\",\"AmendPromulgationDate\":20220525,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"337M50000800049\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=337M50000800049_20270101_504M60000800046\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

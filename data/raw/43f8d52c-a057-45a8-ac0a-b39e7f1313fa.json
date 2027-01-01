@@ -1,0 +1,14 @@
+{
+  "changeId": "43f8d52c-a057-45a8-ac0a-b39e7f1313fa",
+  "sourceId": "egov-pubcomment-list-health",
+  "sourceName": "e-Govパブコメ 意見募集（厚生）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-list-health",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_list_0000000048.xml",
+  "title": "e-Govパブコメ 意見募集（厚生）（取得失敗）",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

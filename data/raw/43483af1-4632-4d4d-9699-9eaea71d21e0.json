@@ -1,0 +1,14 @@
+{
+  "changeId": "43483af1-4632-4d4d-9699-9eaea71d21e0",
+  "sourceId": "egov-pubcomment-list-insurance",
+  "sourceName": "e-Govパブコメ 意見募集（社会保険）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-list-insurance",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_list_0000000050.xml",
+  "title": "e-Govパブコメ 意見募集（社会保険）（取得失敗）",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}

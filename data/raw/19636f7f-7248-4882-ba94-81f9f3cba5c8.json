@@ -1,0 +1,14 @@
+{
+  "changeId": "19636f7f-7248-4882-ba94-81f9f3cba5c8",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:412M50000400411",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#412M50000400411",
+  "title": "弁理士法施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"平成十二年通商産業省令第四百十一号\",\"LawName\":\"弁理士法施行規則\",\"LawNameKana\":\"べんりしほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":20001228,\"AmendName\":\"弁理士法施行規則の一部を改正する省令\",\"AmendNo\":\"令和七年経済産業省令第七十五号\",\"AmendPromulgationDate\":20251125,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"412M50000400411\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=412M50000400411_20270101_507M60000400075\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

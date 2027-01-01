@@ -1,0 +1,15 @@
+{
+  "changeId": "7ceef0df-a8a7-4bfc-b9f7-efdc1ca16f98",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:406CO0000000371",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#406CO0000000371",
+  "title": "政党助成法施行令",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "updated",
+  "bodyExcerpt": "{\"LawTypeName\":\"政令\",\"LawNo\":\"平成六年政令第三百七十一号\",\"LawName\":\"政党助成法施行令\",\"LawNameKana\":\"せいとうじょせいほうせこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19941125,\"AmendName\":\"政治資金規正法施行令及び政党助成法施行令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百三十八号\",\"AmendPromulgationDate\":20261030,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"406CO0000000371\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406CO0000000371_20270101_508CO0000000338\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "diffText": "===================================================================\n--- previous\n+++ current\n@@ -1,4 +1,4 @@\n 政党助成法施行令\n-{\"LawTypeName\":\"政令\",\"LawNo\":\"平成六年政令第三百七十一号\",\"LawName\":\"政党助成法施行令\",\"LawNameKana\":\"せいとうじょせいほうせこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19941125,\"AmendName\":\"政治資金規正法施行令及び政党助成法施行令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百三十八号\",\"AmendPromulgationDate\":20261030,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"406CO0000000371\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406CO0000000371_20270101_508CO0000000338\",\"EnforcementFlg\":0,\"AuthFlg\":0}\n+{\"LawTypeName\":\"政令\",\"LawNo\":\"平成六年政令第三百七十一号\",\"LawName\":\"政党助成法施行令\",\"LawNameKana\":\"せいとうじょせいほうせこうれい\",\"OldLawName\":\"\",\"PromulgationDate\":19941125,\"AmendName\":\"政治資金規正法施行令及び政党助成法施行令の一部を改正する政令\",\"AmendNo\":\"令和八年政令第三百三十八号\",\"AmendPromulgationDate\":20261030,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"406CO0000000371\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=406CO0000000371_20270101_508CO0000000338\",\"EnforcementFlg\":1,\"AuthFlg\":0}\n \n \n",
+  "links": [],
+  "httpStatus": 200
+}

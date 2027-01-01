@@ -1,0 +1,14 @@
+{
+  "changeId": "3b246357-1ae8-4a95-9f29-82e287b84252",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:357M50000002006",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#357M50000002006",
+  "title": "小売物価統計調査規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和五十七年総理府令第六号\",\"LawName\":\"小売物価統計調査規則\",\"LawNameKana\":\"こうりぶっかとうけいちょうさきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19820327,\"AmendName\":\"小売物価統計調査規則の一部を改正する省令\",\"AmendNo\":\"令和七年総務省令第百五号\",\"AmendPromulgationDate\":20251128,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"357M50000002006\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=357M50000002006_20270101_507M60000008105\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}

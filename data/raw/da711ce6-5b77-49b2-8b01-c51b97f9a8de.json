@@ -1,0 +1,14 @@
+{
+  "changeId": "da711ce6-5b77-49b2-8b01-c51b97f9a8de",
+  "sourceId": "egov-law-api",
+  "sourceName": "e-Gov法令API（更新法令一覧）",
+  "sourceWeight": "medium",
+  "targetKey": "api:egov-law-api:353M50000400006",
+  "url": "https://laws.e-gov.go.jp/api/1/updatelawlists/20270101#353M50000400006",
+  "title": "中小企業倒産防止共済法施行規則",
+  "detectedAt": "2027-01-01T08:59:45.287Z",
+  "changeType": "new",
+  "bodyExcerpt": "{\"LawTypeName\":\"府省令\",\"LawNo\":\"昭和五十三年通商産業省令第六号\",\"LawName\":\"中小企業倒産防止共済法施行規則\",\"LawNameKana\":\"ちゅうしょうきぎょうとうさんぼうしきょうさいほうしこうきそく\",\"OldLawName\":\"\",\"PromulgationDate\":19780310,\"AmendName\":\"小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令\",\"AmendNo\":\"令和八年経済産業省令第八十一号\",\"AmendPromulgationDate\":20261117,\"EnforcementDate\":20270101,\"EnforcementComment\":\"\",\"LawId\":\"353M50000400006\",\"LawUrl\":\"https://elaws.e-gov.go.jp/document?lawid=353M50000400006_20270101_508M60000400081\",\"EnforcementFlg\":1,\"AuthFlg\":0}",
+  "links": [],
+  "httpStatus": 200
+}
