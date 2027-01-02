@@ -1,0 +1,14 @@
+{
+  "changeId": "c97d9400-97d1-4568-9a4a-30da0ce592b3",
+  "sourceId": "egov-pubcomment-result-labor",
+  "sourceName": "e-Govパブコメ 結果公示（労働）",
+  "sourceWeight": "medium",
+  "targetKey": "source:egov-pubcomment-result-labor",
+  "url": "https://public-comment.e-gov.go.jp/rss/pcm_result_0000000046.xml",
+  "title": "e-Govパブコメ 結果公示（労働）（取得失敗）",
+  "detectedAt": "2027-01-02T08:39:15.205Z",
+  "changeType": "failed",
+  "bodyExcerpt": "HTTP 403",
+  "links": [],
+  "httpStatus": 0
+}
